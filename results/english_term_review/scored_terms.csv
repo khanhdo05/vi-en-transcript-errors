@@ -1,0 +1,22 @@
+clip_id,occurrence,spoken_term,recognized_span,outcome,flagged
+-9VRg73TzcU_2139170_2148380,1,technical expertise,tếchnico ích bật,replaced,True
+-9VRg73TzcU_2139170_2148380,2,fit,phít,replaced,True
+-9VRg73TzcU_2139170_2148380,3,role,râu,replaced,True
+-FuUJK8p_vI_2287530_2297160,1,user,yêu gió,replaced,True
+-FuUJK8p_vI_2287530_2297160,2,donate,đôn nây,replaced,True
+-FuUJK8p_vI_2287530_2297160,3,donation,đôn nây sừn,replaced,True
+-FuUJK8p_vI_2287530_2297160,4,premium,phi viêm,replaced,True
+-FuUJK8p_vI_2287530_2297160,5,detail,gì têu,replaced,True
+-FuUJK8p_vI_2287530_2297160,6,solution,xô lô sừn,replaced,True
+-pmRVfXodKk_195190_205560,1,follower,phô lô,replaced,True
+-pmRVfXodKk_195190_205560,2,screenshot,sờ quyên sợ,replaced,True
+-pmRVfXodKk_195190_205560,3,follower,phô lô,replaced,True
+-pmRVfXodKk_195190_205560,4,Any collab?,em đi co láp,replaced,True
+-w22PpaNAis_1383310_1395850,1,starting point,startup,replaced,False
+-w22PpaNAis_1383310_1395850,2,maybe,may mắn,replaced,False
+-w22PpaNAis_1383310_1395850,3,make up,mắc cấp,replaced,True
+-w22PpaNAis_1383310_1395850,4,retention rate,ủy tây xinh rét,replaced,True
+0tpY8OAB__4_95290_103900,1,Call of Duty,kho ộp đu ti,replaced,True
+0tpY8OAB__4_95290_103900,2,Battlefield,bát tô phiêu,replaced,True
+0tpY8OAB__4_95290_103900,3,game,ghệ,replaced,True
+0tpY8OAB__4_95290_103900,4,FPS,fps,correct,True

@@ -1,0 +1,24 @@
+clip_id,occurrence,spoken_term,outcome,start_token,end_token,notes
+-9VRg73TzcU_2139170_2148380,1,technical expertise,replaced,12,14,tếchnico ích bật
+-9VRg73TzcU_2139170_2148380,2,fit,replaced,17,17,phít
+-9VRg73TzcU_2139170_2148380,3,role,replaced,21,21,râu
+-9VRg73TzcU_2139170_2148380,4,resume,uncertain,,,Reference says resume. Could not confirm by ear.
+-FuUJK8p_vI_2287530_2297160,1,user,replaced,1,2,yêu gió
+-FuUJK8p_vI_2287530_2297160,2,donate,replaced,10,11,đôn nây
+-FuUJK8p_vI_2287530_2297160,3,donation,replaced,12,14,đôn nây sừn
+-FuUJK8p_vI_2287530_2297160,4,premium,replaced,17,18,phi viêm
+-FuUJK8p_vI_2287530_2297160,5,detail,replaced,37,38,gì têu
+-FuUJK8p_vI_2287530_2297160,6,solution,replaced,40,42,xô lô sừn
+-PjUIs_8LUI_157370_167190,1,he wants to become an actor,omitted,,,Entire English phrase omitted between tokens 18 and 19.
+-pmRVfXodKk_195190_205560,1,follower,replaced,9,10,phô lô
+-pmRVfXodKk_195190_205560,2,screenshot,replaced,21,23,sờ quyên sợ
+-pmRVfXodKk_195190_205560,3,follower,replaced,43,44,phô lô
+-pmRVfXodKk_195190_205560,4,Any collab?,replaced,46,49,em đi co láp
+-w22PpaNAis_1383310_1395850,1,starting point,replaced,4,4,startup
+-w22PpaNAis_1383310_1395850,2,maybe,replaced,19,20,may mắn
+-w22PpaNAis_1383310_1395850,3,make up,replaced,22,23,mắc cấp
+-w22PpaNAis_1383310_1395850,4,retention rate,replaced,49,52,ủy tây xinh rét
+0tpY8OAB__4_95290_103900,1,Call of Duty,replaced,21,24,kho ộp đu ti
+0tpY8OAB__4_95290_103900,2,Battlefield,replaced,26,28,bát tô phiêu
+0tpY8OAB__4_95290_103900,3,game,replaced,41,41,ghệ
+0tpY8OAB__4_95290_103900,4,FPS,correct,45,45,fps
