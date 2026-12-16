@@ -1,0 +1,39 @@
+{
+  "choices": [
+    {
+      "model": "XLM-R + CNN",
+      "settings": "{\"dropout\": 0.4, \"epoch\": 20, \"hidden\": 128, \"lr\": 0.001, \"width\": 1}",
+      "threshold": 0.404215931892395
+    },
+    {
+      "model": "XLM-R + linear",
+      "settings": "{\"dropout\": 0, \"epoch\": 25, \"hidden\": 0, \"lr\": 0.003, \"width\": 0}",
+      "threshold": 0.358430951833725
+    },
+    {
+      "model": "Logistic regression",
+      "settings": "{\"features\": \"six\", \"params\": {\"C\": 1, \"max_iter\": 1000}}",
+      "threshold": 0.43831102344238576
+    },
+    {
+      "model": "XGBoost",
+      "settings": "{\"features\": \"tfidf\", \"params\": {\"eval_metric\": \"logloss\", \"learning_rate\": 0.1, \"max_depth\": 4, \"n_estimators\": 200, \"n_jobs\": 2, \"random_state\": 42, \"tree_method\": \"hist\"}}",
+      "threshold": 0.3085229992866516
+    },
+    {
+      "model": "Random forest",
+      "settings": "{\"features\": \"tfidf\", \"params\": {\"max_depth\": 24, \"min_samples_leaf\": 2, \"n_estimators\": 200, \"n_jobs\": 2, \"random_state\": 42}}",
+      "threshold": 0.32419076512066247
+    }
+  ],
+  "manifest": "64b1d00c9045c367a9822401bd0437944cc8241162eb7f6b9c443031ec70d318",
+  "development": "5dd9c70b8215de706ea9a0ec80d5d63c7236cbf4b7c83ccb260517105778a737",
+  "encoder": "FacebookAI/xlm-roberta-base",
+  "hashes": {
+    "XLM-R + CNN": "bfcec357446c836f41f063f1a58d555b30abaeda13fcac1f609651265b503138",
+    "XLM-R + linear": "2b62319f1131828a59b10eaa5ffb4076629bb737a76ff08dd5717fb485e4d868",
+    "Logistic regression": "ec43bd93edbcf2c379073defca14b7be22727943b4a3c4fce12a4f5b66a72181",
+    "XGBoost": "26919c2742224a566ae628f3ad0a6c70cac8bf42903481fff0c93c6830742afe",
+    "Random forest": "b17b2f8e55e06dce9af36e480a12031dbb2e3f2f383168fea62c153f95f5352c"
+  }
+}
