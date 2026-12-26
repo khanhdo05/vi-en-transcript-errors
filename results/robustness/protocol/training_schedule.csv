@@ -1,0 +1,6 @@
+model,seeds,cv_fits,final_refits
+XLM-R + CNN,10,50,10
+XLM-R + linear,10,50,10
+Logistic regression,1,5,1
+Random forest,10,50,10
+XGBoost,10,50,10
