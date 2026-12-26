@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Cached embeddings and engineered feature matrices
+data/processed/code_switch_om_3000/embeddings/
+data/processed/code_switch_om_3000/engineered_features/
+
+# Trained models and fitted preprocessing objects
+models/robustness/
+
+# Temporary files
+*.tmp
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
