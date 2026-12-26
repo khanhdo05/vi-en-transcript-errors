@@ -1,0 +1,7 @@
+model,comparison,tokens,max_abs_diff,mean_abs_diff,outside_tolerance,exact_match
+Logistic regression,Same seed (42 vs 42),13016,0.0,0.0,0,True
+Logistic regression,Different seeds (42 vs 7),13016,0.0,0.0,0,True
+Random forest,Same seed (42 vs 42),13016,1.1102230246251565e-16,2.175068156725683e-19,0,False
+Random forest,Different seeds (42 vs 7),13016,0.09490553045480188,0.0073702118380402195,12888,False
+XGBoost,Same seed (42 vs 42),13016,0.0,0.0,0,True
+XGBoost,Different seeds (42 vs 7),13016,0.0,0.0,0,True

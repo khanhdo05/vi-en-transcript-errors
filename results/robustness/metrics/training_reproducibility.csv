@@ -1,0 +1,11 @@
+model,comparison,tokens,max_abs_diff,mean_abs_diff,outside_tolerance,exact_match
+XLM-R + CNN,Same seed (7 vs 7),13016,0.0,0.0,0,True
+XLM-R + CNN,Different seeds (7 vs 42),13016,0.3240688145160675,0.014640543352264846,12532,False
+XLM-R + linear,Same seed (7 vs 7),13016,0.0,0.0,0,True
+XLM-R + linear,Different seeds (7 vs 42),13016,0.14791828393936157,0.01267046623572351,12943,False
+Logistic regression,Same seed (42 vs 42),13016,0.0,0.0,0,True
+Logistic regression,Different seeds (42 vs 7),13016,0.0,0.0,0,True
+Random forest,Same seed (42 vs 42),13016,1.1102230246251565e-16,2.175068156725683e-19,0,False
+Random forest,Different seeds (42 vs 7),13016,0.09490553045480188,0.0073702118380402195,12888,False
+XGBoost,Same seed (42 vs 42),13016,0.0,0.0,0,True
+XGBoost,Different seeds (42 vs 7),13016,0.0,0.0,0,True
