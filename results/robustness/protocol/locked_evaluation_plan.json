@@ -1,0 +1,365 @@
+{
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 2026,
+    "confidence_level": 0.95,
+    "development_hash": "5dd9c70b8215de706ea9a0ec80d5d63c7236cbf4b7c83ccb260517105778a737",
+    "feature_key": "772fdcc83b41049a",
+    "fpr_tie_rule": "lowest FPR, then highest threshold",
+    "model_settings": {
+        "Logistic regression": {
+            "features": "six",
+            "params": {
+                "C": 1,
+                "max_iter": 1000
+            }
+        },
+        "Random forest": {
+            "features": "tfidf",
+            "params": {
+                "max_depth": 24,
+                "min_samples_leaf": 2,
+                "n_estimators": 200,
+                "n_jobs": 2,
+                "random_state": 42
+            }
+        },
+        "XGBoost": {
+            "features": "tfidf",
+            "params": {
+                "eval_metric": "logloss",
+                "learning_rate": 0.1,
+                "max_depth": 4,
+                "n_estimators": 200,
+                "n_jobs": 2,
+                "random_state": 42,
+                "tree_method": "hist"
+            }
+        },
+        "XLM-R + CNN": {
+            "dropout": 0.4,
+            "epoch": 20,
+            "hidden": 128,
+            "lr": 0.001,
+            "width": 1
+        },
+        "XLM-R + linear": {
+            "dropout": 0,
+            "epoch": 25,
+            "hidden": 0,
+            "lr": 0.003,
+            "width": 0
+        }
+    },
+    "primary_metric": "f1",
+    "primary_strategy": "max_f1",
+    "protocol_hash": "4b2faa0fd99d55c65c4e7c90b1a963367b7a6d666d0e524fc0222629af870e09",
+    "run_key": "4bb7c5a8dbe8b099",
+    "supplementary_fpr_limit": 0.05,
+    "supplementary_strategy": "fpr_05",
+    "test_hash": "e9c141dce2bb7aaa6e4a3fb4ef9c7e3b21bd9c62b52849568144b665a67e8f6a",
+    "threshold_rule": "score >= threshold",
+    "thresholds": [
+        {
+            "fpr_05": 0.5492123541916315,
+            "max_f1": 0.43831102344238576,
+            "model": "Logistic regression",
+            "seed": 42
+        },
+        {
+            "fpr_05": 0.3748065177075929,
+            "max_f1": 0.319076085951572,
+            "model": "Random forest",
+            "seed": 7
+        },
+        {
+            "fpr_05": 0.38056126140863983,
+            "max_f1": 0.32419076512066247,
+            "model": "Random forest",
+            "seed": 42
+        },
+        {
+            "fpr_05": 0.37814521775220244,
+            "max_f1": 0.3188134923066912,
+            "model": "Random forest",
+            "seed": 123
+        },
+        {
+            "fpr_05": 0.373102669123165,
+            "max_f1": 0.31876142952472686,
+            "model": "Random forest",
+            "seed": 256
+        },
+        {
+            "fpr_05": 0.3694124521073133,
+            "max_f1": 0.3230197355978545,
+            "model": "Random forest",
+            "seed": 512
+        },
+        {
+            "fpr_05": 0.3735017993321077,
+            "max_f1": 0.3181790811187299,
+            "model": "Random forest",
+            "seed": 1024
+        },
+        {
+            "fpr_05": 0.37350829591679263,
+            "max_f1": 0.32284695750172837,
+            "model": "Random forest",
+            "seed": 2024
+        },
+        {
+            "fpr_05": 0.37097149754863873,
+            "max_f1": 0.31831738724359226,
+            "model": "Random forest",
+            "seed": 2025
+        },
+        {
+            "fpr_05": 0.3727510184235277,
+            "max_f1": 0.3214586616773732,
+            "model": "Random forest",
+            "seed": 2026
+        },
+        {
+            "fpr_05": 0.3704203144535571,
+            "max_f1": 0.31447155793317544,
+            "model": "Random forest",
+            "seed": 31415
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 7
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 42
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 123
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 256
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 512
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 1024
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 2024
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 2025
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 2026
+        },
+        {
+            "fpr_05": 0.6277222037315369,
+            "max_f1": 0.3085229992866516,
+            "model": "XGBoost",
+            "seed": 31415
+        },
+        {
+            "fpr_05": 0.46973079442977905,
+            "max_f1": 0.404215931892395,
+            "model": "XLM-R + CNN",
+            "seed": 7
+        },
+        {
+            "fpr_05": 0.46021056175231934,
+            "max_f1": 0.3845863938331604,
+            "model": "XLM-R + CNN",
+            "seed": 42
+        },
+        {
+            "fpr_05": 0.5297951102256775,
+            "max_f1": 0.42117905616760254,
+            "model": "XLM-R + CNN",
+            "seed": 123
+        },
+        {
+            "fpr_05": 0.47921308875083923,
+            "max_f1": 0.3865366578102112,
+            "model": "XLM-R + CNN",
+            "seed": 256
+        },
+        {
+            "fpr_05": 0.44730234146118164,
+            "max_f1": 0.37587782740592957,
+            "model": "XLM-R + CNN",
+            "seed": 512
+        },
+        {
+            "fpr_05": 0.4370962083339691,
+            "max_f1": 0.37340983748435974,
+            "model": "XLM-R + CNN",
+            "seed": 1024
+        },
+        {
+            "fpr_05": 0.5082051157951355,
+            "max_f1": 0.42435482144355774,
+            "model": "XLM-R + CNN",
+            "seed": 2024
+        },
+        {
+            "fpr_05": 0.496204674243927,
+            "max_f1": 0.41702261567115784,
+            "model": "XLM-R + CNN",
+            "seed": 2025
+        },
+        {
+            "fpr_05": 0.4855206608772278,
+            "max_f1": 0.43241217732429504,
+            "model": "XLM-R + CNN",
+            "seed": 2026
+        },
+        {
+            "fpr_05": 0.48053306341171265,
+            "max_f1": 0.38100239634513855,
+            "model": "XLM-R + CNN",
+            "seed": 31415
+        },
+        {
+            "fpr_05": 0.4817860722541809,
+            "max_f1": 0.358430951833725,
+            "model": "XLM-R + linear",
+            "seed": 7
+        },
+        {
+            "fpr_05": 0.48440343141555786,
+            "max_f1": 0.36823317408561707,
+            "model": "XLM-R + linear",
+            "seed": 42
+        },
+        {
+            "fpr_05": 0.4948772192001343,
+            "max_f1": 0.39083996415138245,
+            "model": "XLM-R + linear",
+            "seed": 123
+        },
+        {
+            "fpr_05": 0.5465431809425354,
+            "max_f1": 0.4035826623439789,
+            "model": "XLM-R + linear",
+            "seed": 256
+        },
+        {
+            "fpr_05": 0.5595532655715942,
+            "max_f1": 0.43146201968193054,
+            "model": "XLM-R + linear",
+            "seed": 512
+        },
+        {
+            "fpr_05": 0.5211775898933411,
+            "max_f1": 0.3729519546031952,
+            "model": "XLM-R + linear",
+            "seed": 1024
+        },
+        {
+            "fpr_05": 0.4902094900608063,
+            "max_f1": 0.3852396607398987,
+            "model": "XLM-R + linear",
+            "seed": 2024
+        },
+        {
+            "fpr_05": 0.5325794219970703,
+            "max_f1": 0.42882871627807617,
+            "model": "XLM-R + linear",
+            "seed": 2025
+        },
+        {
+            "fpr_05": 0.5055792331695557,
+            "max_f1": 0.3855738639831543,
+            "model": "XLM-R + linear",
+            "seed": 2026
+        },
+        {
+            "fpr_05": 0.5070371031761169,
+            "max_f1": 0.39706653356552124,
+            "model": "XLM-R + linear",
+            "seed": 31415
+        }
+    ],
+    "training_schedule": {
+        "Logistic regression": [
+            42
+        ],
+        "Random forest": [
+            7,
+            42,
+            123,
+            256,
+            512,
+            1024,
+            2024,
+            2025,
+            2026,
+            31415
+        ],
+        "XGBoost": [
+            7,
+            42,
+            123,
+            256,
+            512,
+            1024,
+            2024,
+            2025,
+            2026,
+            31415
+        ],
+        "XLM-R + CNN": [
+            7,
+            42,
+            123,
+            256,
+            512,
+            1024,
+            2024,
+            2025,
+            2026,
+            31415
+        ],
+        "XLM-R + linear": [
+            7,
+            42,
+            123,
+            256,
+            512,
+            1024,
+            2024,
+            2025,
+            2026,
+            31415
+        ]
+    },
+    "training_schedule_hash": "89dcdd2f0e2b7f1fdfee66e9bb0bc1684b8cdcbe9d9e02f78e274c629c9ce60d",
+    "xlmr_model": "FacebookAI/xlm-roberta-base",
+    "xlmr_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+}
