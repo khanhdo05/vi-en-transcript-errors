@@ -1,0 +1,11 @@
+{
+  "metadata_hash": "89ee781f5556adea8fac0469c359887b0c6548e0f41e02683be61094f4a8b1fc",
+  "dataset_revision": "21beffb18c4974550a4bec66adb59c516cad1947",
+  "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b",
+  "reference_mismatches": 0,
+  "malformed_word_fields": 0,
+  "malformed_target_fields": 0,
+  "structured_entries": 1028,
+  "entries_without_unique_surface_match": 275,
+  "status": "Pending review of metadata diagnostics, occurrence mapping, and audit design"
+}

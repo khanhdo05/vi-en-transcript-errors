@@ -1,0 +1,10 @@
+{
+  "stage": "metadata feasibility only; no classifier scores loaded",
+  "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b",
+  "statistical_plan_hash": "345a618564bc524c3d4b78534e5a06e6399b2a96f9bc4eb8032eff6106ba703e",
+  "clips_hash": "8462e6763d14f4ca1204d518bc91e0064b75c7bb7a4ee08b38eb72dc3c20db3a",
+  "tokens_hash": "e9c141dce2bb7aaa6e4a3fb4ef9c7e3b21bd9c62b52849568144b665a67e8f6a",
+  "development_hash": "5dd9c70b8215de706ea9a0ec80d5d63c7236cbf4b7c83ccb260517105778a737",
+  "dataset": "nhatminh/code_switch_OM",
+  "split": "train"
+}

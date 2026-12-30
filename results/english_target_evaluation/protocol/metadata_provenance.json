@@ -1,0 +1,14 @@
+{
+  "dataset": "nhatminh/code_switch_OM",
+  "revision": "21beffb18c4974550a4bec66adb59c516cad1947",
+  "split": "train",
+  "rows": 1000,
+  "metadata_hash": "89ee781f5556adea8fac0469c359887b0c6548e0f41e02683be61094f4a8b1fc",
+  "clips_hash": "8462e6763d14f4ca1204d518bc91e0064b75c7bb7a4ee08b38eb72dc3c20db3a",
+  "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b",
+  "versions": {
+    "python": "3.14.0",
+    "datasets": "4.8.5",
+    "huggingface_hub": "0.36.2"
+  }
+}
