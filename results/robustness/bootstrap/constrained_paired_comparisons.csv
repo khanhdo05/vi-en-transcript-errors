@@ -1,0 +1,5 @@
+model_1,model_2,metric,difference,confidence_level,ci_lower,ci_upper,excludes_zero,comparison_type
+XLM-R + CNN,XLM-R + linear,recall,-0.0020462122082998135,0.95,-0.006897843694097211,0.002843626315140975,False,Exploratory
+XLM-R + CNN,XLM-R + linear,false_positive_rate,-0.007429414416260292,0.95,-0.009172956953644246,-0.0056831987406606695,True,Exploratory
+XLM-R + CNN,Logistic regression,recall,0.055845499482699124,0.95,0.04579602971125442,0.06581008318730375,True,Exploratory
+XLM-R + CNN,Logistic regression,false_positive_rate,-0.00531901815350571,0.95,-0.009628075917126293,-0.0011192865754529075,True,Exploratory
