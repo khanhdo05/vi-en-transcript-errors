@@ -1,0 +1,47 @@
+{
+    "analysis_type": "follow-up robustness analysis",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 2026,
+    "bootstrap_unit": "source_video",
+    "development_fpr_limit": 0.05,
+    "difference_statistic": "difference_of_model_means",
+    "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b",
+    "familywise_alpha": 0.05,
+    "individual_interval_quantiles": [
+        0.025,
+        0.975
+    ],
+    "interval_method": "percentile",
+    "metric_weighting": "pooled_tokens",
+    "multiplicity_adjustment": "Bonferroni",
+    "primary_comparisons": [
+        [
+            "XLM-R + CNN",
+            "XLM-R + linear"
+        ],
+        [
+            "XLM-R + CNN",
+            "Logistic regression"
+        ]
+    ],
+    "primary_interval_quantiles": [
+        0.0125,
+        0.9875
+    ],
+    "primary_metric": "f1",
+    "primary_strategy": "max_f1",
+    "report_achieved_test_fpr": true,
+    "resample_training_seeds": false,
+    "sampling_with_replacement": true,
+    "seed_aggregation": "arithmetic_mean_of_per_seed_metrics",
+    "shared_samples_across_models": true,
+    "shared_samples_across_seeds": true,
+    "shared_samples_across_strategies": true,
+    "supplementary_analysis": "exploratory",
+    "test_probabilities_already_generated": true,
+    "test_set_previously_evaluated": true,
+    "thresholds_fixed": true,
+    "training_variability": "sample_standard_deviation",
+    "uncertainty_scope": "Test-video sampling conditional on fitted runs, development data, selected configurations and thresholds",
+    "videos_per_replicate": 200
+}

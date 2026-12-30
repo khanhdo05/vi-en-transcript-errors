@@ -1,0 +1,49 @@
+{
+  "analysis_type": "follow-up robustness analysis",
+  "timing": "Documented after test probabilities were generated and before repeated-seed test performance summaries were calculated.",
+  "locked_evaluation_plan_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b",
+  "primary_estimand": "Arithmetic mean of pooled-token F1 across retained fitted runs, conditional on those runs.",
+  "seed_aggregation": "Compute metrics separately for each retained fitted run, then average within model family; logistic regression contributes one run.",
+  "primary_strategy": "max_f1",
+  "primary_comparisons": [
+    [
+      "XLM-R + CNN",
+      "XLM-R + linear"
+    ],
+    [
+      "XLM-R + CNN",
+      "Logistic regression"
+    ]
+  ],
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 2026,
+    "unit": "source video",
+    "videos_per_replicate": 200,
+    "replacement": true,
+    "preserve_video_multiplicity": true,
+    "shared_sample_across": "all models, training seeds, and threshold-selection strategies",
+    "statistic": "Pool token confusion counts across sampled videos separately for each fitted run, compute metrics per run, average within model family, then subtract model-family means.",
+    "fixed": "Fitted classifiers and development-selected thresholds; no seed resampling."
+  },
+  "intervals": {
+    "method": "percentile",
+    "model_specific_percentiles": [
+      2.5,
+      97.5
+    ],
+    "primary_difference_percentiles": [
+      1.25,
+      98.75
+    ],
+    "primary_adjustment": "Bonferroni for two primary F1 comparisons, targeting 95% family-wise coverage.",
+    "secondary_difference_percentiles": [
+      2.5,
+      97.5
+    ],
+    "secondary_interpretation": "exploratory"
+  },
+  "training_variability": "Sample standard deviation across retained seed metrics; undefined for the single logistic regression run.",
+  "scope": "Test-video sampling uncertainty conditional on fitted runs, development data, model selection, and thresholds. Excludes development resampling and repeated model selection. Token-pooled performance weights videos by token contribution; dependence across videos sharing a speaker may remain.",
+  "supplementary_analysis": "Use development-selected thresholds with development FPR at most 5%; report achieved test recall and FPR without guaranteeing 5% test FPR."
+}

@@ -1,0 +1,10 @@
+{
+    "recorded_at_utc": "2026-12-30T20:43:17.734863+00:00",
+    "git_revision": "4d2dbc5b7c92e65e60ec20d25838a8705b887812",
+    "working_tree_status": "M notebooks/8_robustness_and_statistical_evaluation.ipynb\n?? results/robustness/metrics/final_refit_runtime.csv\n?? results/robustness/metrics/final_refit_summary.csv\n?? results/robustness/metrics/refits/\n?? results/robustness/protocol/source_provenance_7d7faf3356846de4.json\n?? results/robustness/protocol/statistical_analysis_plan.json\n?? results/robustness/protocol/statistical_analysis_supplement.json",
+    "tracked_source_diff_hash": "e5597d257a2b802b5113ec6e1b017d126cff6e6065e7d0ac0da4343cf8549365",
+    "notebook_source_hash": "e23857e820c445d53ed4a5107ad9c3ef5cec81022e16f7df0cef0446e9246a03",
+    "executable_cells": 96,
+    "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b",
+    "statistical_hash": "345a618564bc524c3d4b78534e5a06e6399b2a96f9bc4eb8032eff6106ba703e"
+}

@@ -1,0 +1,18 @@
+{
+    "model": "XLM-R + linear",
+    "seed": 2026,
+    "settings": {
+        "dropout": 0,
+        "epoch": 25,
+        "hidden": 0,
+        "lr": 0.003,
+        "width": 0
+    },
+    "training_tokens": 65082,
+    "training_clips": 2000,
+    "training_videos": 400,
+    "seconds": 4.588939553999808,
+    "filename": "linear_seed2026.pt",
+    "model_hash": "4e1cd596c2781ec163090ca951105f229202efdc5973c1683e3db11b84757af0",
+    "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b"
+}

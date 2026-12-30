@@ -1,0 +1,18 @@
+{
+    "model": "XLM-R + CNN",
+    "seed": 42,
+    "settings": {
+        "dropout": 0.4,
+        "epoch": 20,
+        "hidden": 128,
+        "lr": 0.001,
+        "width": 1
+    },
+    "training_tokens": 65082,
+    "training_clips": 2000,
+    "training_videos": 400,
+    "seconds": 4.363532890999522,
+    "filename": "cnn_seed42.pt",
+    "model_hash": "e486f955587b1b512cd0dd7728c0eaadcb0992a5f744580f8ddb98370f2c7e53",
+    "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b"
+}

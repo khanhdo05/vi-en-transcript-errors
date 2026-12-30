@@ -1,0 +1,21 @@
+{
+    "model": "Random forest",
+    "seed": 42,
+    "settings": {
+        "features": "tfidf",
+        "params": {
+            "max_depth": 24,
+            "min_samples_leaf": 2,
+            "n_estimators": 200,
+            "n_jobs": 2,
+            "random_state": 42
+        }
+    },
+    "training_tokens": 65082,
+    "training_clips": 2000,
+    "training_videos": 400,
+    "seconds": 1.6152596769998127,
+    "filename": "rf_seed42.joblib",
+    "model_hash": "61bce173c90fbec2a486fc0639cd350c106e90dfebb917da8d0d029fef238f73",
+    "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b"
+}

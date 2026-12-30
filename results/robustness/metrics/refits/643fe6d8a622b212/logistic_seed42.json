@@ -1,0 +1,18 @@
+{
+    "model": "Logistic regression",
+    "seed": 42,
+    "settings": {
+        "features": "six",
+        "params": {
+            "C": 1,
+            "max_iter": 1000
+        }
+    },
+    "training_tokens": 65082,
+    "training_clips": 2000,
+    "training_videos": 400,
+    "seconds": 31.634287677999964,
+    "filename": "logistic_seed42.joblib",
+    "model_hash": "6d209b4671331c6ca38970181144f6e4af8a827c838efff548d3f008386668b6",
+    "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b"
+}

@@ -1,0 +1,23 @@
+{
+    "model": "XGBoost",
+    "seed": 256,
+    "settings": {
+        "features": "tfidf",
+        "params": {
+            "eval_metric": "logloss",
+            "learning_rate": 0.1,
+            "max_depth": 4,
+            "n_estimators": 200,
+            "n_jobs": 2,
+            "random_state": 42,
+            "tree_method": "hist"
+        }
+    },
+    "training_tokens": 65082,
+    "training_clips": 2000,
+    "training_videos": 400,
+    "seconds": 1.4975033979999353,
+    "filename": "xgb_seed256.joblib",
+    "model_hash": "ed7bd5266b1d7cfba2e5502d3d3d3af0adfdcd39bbb955eeeefb55f5d7e90d67",
+    "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b"
+}
