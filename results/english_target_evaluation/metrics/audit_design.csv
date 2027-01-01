@@ -1,0 +1,12 @@
+stratum,available,selected,inclusion_probability,sampling_weight
+correct,41,41,1.0,1.0
+replaced_direct,166,25,0.15060240963855423,6.64
+replaced_anchored,209,35,0.1674641148325359,5.9714285714285715
+omitted,8,8,1.0,1.0
+ambiguous_omission,66,15,0.22727272727272727,4.4
+ambiguous_boundary,261,25,0.09578544061302682,10.44
+extended_only,16,16,1.0,1.0
+reference_repeated,154,12,0.07792207792207792,12.833333333333334
+reference_unmatched,102,8,0.0784313725490196,12.75
+reference_ambiguous,3,3,1.0,1.0
+reference_overlap,2,2,1.0,1.0

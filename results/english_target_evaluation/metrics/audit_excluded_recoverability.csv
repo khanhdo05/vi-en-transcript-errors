@@ -1,0 +1,9 @@
+stratum,audited,recoverable,recovery_rate,omissions
+ambiguous_boundary,25,25,1.0,0
+ambiguous_omission,15,10,0.6666666666666666,3
+extended_only,16,15,0.9375,0
+omitted,8,0,0.0,8
+reference_ambiguous,3,2,0.6666666666666666,0
+reference_overlap,2,1,0.5,0
+reference_repeated,12,11,0.9166666666666666,0
+reference_unmatched,8,2,0.25,0

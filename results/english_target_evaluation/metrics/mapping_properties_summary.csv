@@ -1,0 +1,5 @@
+unique_direct_span,stable_anchors,targets,exact_all,exact_possible,only_empty,mixed_empty
+False,False,327,0,0,0,66
+False,True,209,0,0,0,0
+True,False,104,18,18,7,0
+True,True,111,23,23,1,0

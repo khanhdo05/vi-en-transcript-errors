@@ -1,0 +1,3 @@
+population,original_annotations,reference_eligible,scoreable,correct,replaced,clips,videos,unique_terms,reference_coverage,overall_coverage,replacement_prevalence
+strict,1028,751,416,41,375,412,173,321,0.5539280958721704,0.4046692607003891,0.9014423076923077
+extended,1028,767,426,41,385,422,175,326,0.5554106910039114,0.4143968871595331,0.903755868544601

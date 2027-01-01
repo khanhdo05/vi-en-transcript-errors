@@ -1,0 +1,3 @@
+population,targets,unique_direct_span,multiple_direct_spans,stable_anchors,multiple_with_anchors,multiple_without_anchors,only_empty_spans,empty_and_nonempty_possible
+strict,751,215,536,320,209,327,8,66
+extended,767,218,549,328,216,333,8,66

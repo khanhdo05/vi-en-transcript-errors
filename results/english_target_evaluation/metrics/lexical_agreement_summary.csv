@@ -1,0 +1,4 @@
+category,targets,percentage
+Exact match across all direct spans,41,5.459387483355526
+Exact match across some direct spans,0,0.0
+No exact match across direct spans,710,94.54061251664447

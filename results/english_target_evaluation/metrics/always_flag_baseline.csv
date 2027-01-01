@@ -1,0 +1,3 @@
+population,precision,recall,false_positive_rate,balanced_accuracy,f1
+strict,0.9014423076923077,1.0,1.0,0.5,0.9481668773704172
+extended,0.903755868544601,1.0,1.0,0.5,0.9494451294697904

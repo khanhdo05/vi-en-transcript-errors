@@ -1,0 +1,88 @@
+{
+  "alignment_protocol_hash": "4da74a7b61727c96bbce38dcc7dca2c360482d018ed980b0e6558a63e3e157ad",
+  "notebook_8_evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b",
+  "automated_labels_hash": "d3dde667caa393c3c93c27c05c4b26edca1cd7a10df14e11565fc2431a4d774b",
+  "primary_population": "strict_scoreable",
+  "secondary_population": "extended_scoreable",
+  "evaluation_unit": "dataset_target_occurrence",
+  "primary_strategy": "max_f1",
+  "secondary_strategy": "fpr_05",
+  "thresholds_fixed": true,
+  "additional_training": false,
+  "flag_rule": "any_recognized_token_at_or_above_threshold",
+  "primary_metrics": [
+    "recall",
+    "false_positive_rate"
+  ],
+  "secondary_metrics": [
+    "balanced_accuracy",
+    "precision",
+    "f1"
+  ],
+  "primary_comparisons": [
+    [
+      "XLM-R + CNN",
+      "XLM-R + linear"
+    ],
+    [
+      "XLM-R + CNN",
+      "Logistic regression"
+    ]
+  ],
+  "number_primary_comparisons": 4,
+  "familywise_alpha": 0.05,
+  "multiplicity_adjustment": "Bonferroni",
+  "primary_quantiles": [
+    0.00625,
+    0.99375
+  ],
+  "recall_denominator": "scoreable_replacements",
+  "fpr_denominator": "scoreable_correct_targets",
+  "precision_population": "scoreable_annotated_targets",
+  "report_omissions_separately": true,
+  "report_evaluation_coverage": true,
+  "bootstrap_unit": "source_video",
+  "bootstrap_sampling_frame": "all_200_original_test_videos",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "shared_video_samples": true,
+  "seed_aggregation": "mean_of_per_seed_metrics",
+  "resample_training_seeds": false,
+  "zero_denominator": "undefined_report_invalid_replicates",
+  "audit_seed": 2026,
+  "audit_size": 190,
+  "audit_allocation": {
+    "correct": 41,
+    "replaced_direct": 25,
+    "replaced_anchored": 35,
+    "omitted": 8,
+    "ambiguous_omission": 15,
+    "ambiguous_boundary": 25,
+    "extended_only": 16,
+    "reference_repeated": 12,
+    "reference_unmatched": 8,
+    "reference_ambiguous": 3,
+    "reference_overlap": 2
+  },
+  "audit_sampling": "stratified_without_replacement",
+  "sampling_weights": "inverse_inclusion_probability",
+  "annotator_count": 1,
+  "hide_automated_outcomes": true,
+  "hide_automated_spans": true,
+  "hide_classifier_predictions": true,
+  "hide_sampling_strata": true,
+  "accept_equivalent_spacing_and_hyphenation": true,
+  "phonetic_rendering_is_replacement": true,
+  "replacement_subtypes": [
+    "partial",
+    "phonetic",
+    "lexical",
+    "other_unclear"
+  ],
+  "subtypes_optional": true,
+  "manual_labels_overwrite_automated_labels": false,
+  "audit_estimates_all_spoken_english_coverage": false,
+  "analysis_type": "follow-up evaluation",
+  "previously_evaluated_test_set": true,
+  "sensitivity_analyses_exploratory": true
+}

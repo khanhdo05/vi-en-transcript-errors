@@ -1,0 +1,42 @@
+{
+  "dataset": "nhatminh/code_switch_OM",
+  "dataset_revision": "21beffb18c4974550a4bec66adb59c516cad1947",
+  "test_clips": 1000,
+  "test_videos": 200,
+  "structured_annotations": 1028,
+  "clips_hash": "8462e6763d14f4ca1204d518bc91e0064b75c7bb7a4ee08b38eb72dc3c20db3a",
+  "tokens_hash": "e9c141dce2bb7aaa6e4a3fb4ef9c7e3b21bd9c62b52849568144b665a67e8f6a",
+  "metadata_hash": "89ee781f5556adea8fac0469c359887b0c6548e0f41e02683be61094f4a8b1fc",
+  "evaluation_hash": "643fe6d8a622b21267f487bd56af2c1f84a145da1addab730fda688e8c520a6b",
+  "primary_reference_matching": "unique_exact_surface",
+  "secondary_reference_matching": "canonical_and_hyphen",
+  "reject_partial_token_matches": true,
+  "allow_fuzzy_matching": false,
+  "exclude_reference_overlaps": true,
+  "alignment": "unit_cost_levenshtein",
+  "consider_all_optimal_paths": true,
+  "path_consistent_boundaries": true,
+  "reference_indexing": "zero_based_inclusive",
+  "recognized_indexing": "zero_based_half_open",
+  "anchor_rule": "immediately_adjacent_stable_matches",
+  "outcome_priority": [
+    "unique_exact_direct",
+    "all_empty",
+    "mixed_empty",
+    "unique_nonempty_replacement",
+    "stable_anchored_replacement",
+    "unresolved_boundary"
+  ],
+  "scoreable_outcomes": [
+    "correct",
+    "replaced_direct",
+    "replaced_anchored"
+  ],
+  "exclude_recognized_overlaps": true,
+  "strict_reference_targets": 751,
+  "extended_reference_targets": 767,
+  "strict_scoreable_targets": 416,
+  "extended_scoreable_targets": 426,
+  "alignment_source_hash": "1db615b8f6f99f50dbc0b87307364b364f5d7d0039f6edadc8596fcd3f47ebe7",
+  "occurrence_hash": "d3dde667caa393c3c93c27c05c4b26edca1cd7a10df14e11565fc2431a4d774b"
+}

@@ -1,0 +1,83 @@
+model,seed,strategy,identical
+Logistic regression,42,max_f1,True
+Logistic regression,42,fpr_05,True
+Random forest,7,max_f1,True
+Random forest,7,fpr_05,True
+Random forest,42,max_f1,True
+Random forest,42,fpr_05,True
+Random forest,123,max_f1,True
+Random forest,123,fpr_05,True
+Random forest,256,max_f1,True
+Random forest,256,fpr_05,True
+Random forest,512,max_f1,True
+Random forest,512,fpr_05,True
+Random forest,1024,max_f1,True
+Random forest,1024,fpr_05,True
+Random forest,2024,max_f1,True
+Random forest,2024,fpr_05,True
+Random forest,2025,max_f1,True
+Random forest,2025,fpr_05,True
+Random forest,2026,max_f1,True
+Random forest,2026,fpr_05,True
+Random forest,31415,max_f1,True
+Random forest,31415,fpr_05,True
+XGBoost,7,max_f1,True
+XGBoost,7,fpr_05,True
+XGBoost,42,max_f1,True
+XGBoost,42,fpr_05,True
+XGBoost,123,max_f1,True
+XGBoost,123,fpr_05,True
+XGBoost,256,max_f1,True
+XGBoost,256,fpr_05,True
+XGBoost,512,max_f1,True
+XGBoost,512,fpr_05,True
+XGBoost,1024,max_f1,True
+XGBoost,1024,fpr_05,True
+XGBoost,2024,max_f1,True
+XGBoost,2024,fpr_05,True
+XGBoost,2025,max_f1,True
+XGBoost,2025,fpr_05,True
+XGBoost,2026,max_f1,True
+XGBoost,2026,fpr_05,True
+XGBoost,31415,max_f1,True
+XGBoost,31415,fpr_05,True
+XLM-R + CNN,7,max_f1,True
+XLM-R + CNN,7,fpr_05,True
+XLM-R + CNN,42,max_f1,True
+XLM-R + CNN,42,fpr_05,True
+XLM-R + CNN,123,max_f1,True
+XLM-R + CNN,123,fpr_05,True
+XLM-R + CNN,256,max_f1,True
+XLM-R + CNN,256,fpr_05,True
+XLM-R + CNN,512,max_f1,True
+XLM-R + CNN,512,fpr_05,True
+XLM-R + CNN,1024,max_f1,True
+XLM-R + CNN,1024,fpr_05,True
+XLM-R + CNN,2024,max_f1,True
+XLM-R + CNN,2024,fpr_05,True
+XLM-R + CNN,2025,max_f1,True
+XLM-R + CNN,2025,fpr_05,True
+XLM-R + CNN,2026,max_f1,True
+XLM-R + CNN,2026,fpr_05,True
+XLM-R + CNN,31415,max_f1,True
+XLM-R + CNN,31415,fpr_05,True
+XLM-R + linear,7,max_f1,True
+XLM-R + linear,7,fpr_05,True
+XLM-R + linear,42,max_f1,True
+XLM-R + linear,42,fpr_05,True
+XLM-R + linear,123,max_f1,True
+XLM-R + linear,123,fpr_05,True
+XLM-R + linear,256,max_f1,True
+XLM-R + linear,256,fpr_05,True
+XLM-R + linear,512,max_f1,True
+XLM-R + linear,512,fpr_05,True
+XLM-R + linear,1024,max_f1,True
+XLM-R + linear,1024,fpr_05,True
+XLM-R + linear,2024,max_f1,True
+XLM-R + linear,2024,fpr_05,True
+XLM-R + linear,2025,max_f1,True
+XLM-R + linear,2025,fpr_05,True
+XLM-R + linear,2026,max_f1,True
+XLM-R + linear,2026,fpr_05,True
+XLM-R + linear,31415,max_f1,True
+XLM-R + linear,31415,fpr_05,True

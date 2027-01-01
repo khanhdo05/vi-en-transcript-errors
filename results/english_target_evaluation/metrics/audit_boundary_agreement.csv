@@ -1,0 +1,4 @@
+outcome,audited,exact_matches,exact_agreement,mean_iou,median_iou
+correct,41,41,1.0,1.0,1.0
+replaced_anchored,35,32,0.9142857142857143,0.95,1.0
+replaced_direct,25,21,0.84,0.8666666666666667,1.0

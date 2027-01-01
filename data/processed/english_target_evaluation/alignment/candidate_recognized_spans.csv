@@ -1,0 +1,768 @@
+clip_id,video_id,annotation_index,word,surface,reference_span,ref_start,ref_end,strict,match_method,n_direct_spans,direct_spans,unique_direct_span,empty_possible,nonempty_possible,stable_anchors,anchor_start,anchor_end,anchor_text
+-6Ngqhf_Jtg_1343360_1350830,-6Ngqhf_Jtg,0,methodology,methodology,methodology,32,32,True,exact,5,"[[29, 30], [30, 30], [30, 31], [31, 31], [31, 32]]",False,True,True,False,,,
+-6Ngqhf_Jtg_2025590_2032720,-6Ngqhf_Jtg,0,tipping,tipping,tipping,11,11,True,exact,2,"[[12, 13], [13, 14]]",False,False,True,False,,,
+-6Ngqhf_Jtg_2572570_2579320,-6Ngqhf_Jtg,0,everywhere,everywhere,everywhere,5,5,True,exact,1,"[[5, 6]]",True,False,True,True,5,6,evra
+-6Ngqhf_Jtg_3115240_3125150,-6Ngqhf_Jtg,0,interpersonal,interpersonal,interpersonal,33,33,True,exact,1,"[[33, 34]]",True,False,True,False,,,
+-6Ngqhf_Jtg_434860_442930,-6Ngqhf_Jtg,0,must-have,must have,must have,23,24,True,exact,1,"[[20, 22]]",True,False,True,True,20,22,mát hết
+-M38Wg_V2Dw_1432560_1441050,-M38Wg_V2Dw,0,notify,notify,notify,21,21,True,exact,3,"[[23, 24], [24, 25], [25, 26]]",False,False,True,True,23,26,máy phi tai
+-M38Wg_V2Dw_1734100_1744080,-M38Wg_V2Dw,0,thread,thread,thread,12,12,True,exact,1,"[[14, 15]]",True,False,True,True,14,15,thuyết
+-M38Wg_V2Dw_1970890_1979120,-M38Wg_V2Dw,0,illegal,illegal,illegal,6,6,True,exact,3,"[[6, 7], [7, 8], [8, 9]]",False,False,True,False,,,
+-M38Wg_V2Dw_495360_503610,-M38Wg_V2Dw,0,alarm,alarm,alarm,24,24,True,exact,1,"[[26, 27]]",True,False,True,False,,,
+-M38Wg_V2Dw_765110_773560,-M38Wg_V2Dw,0,invitation,invitation,invitation,6,6,True,exact,4,"[[7, 8], [8, 9], [9, 10], [10, 11]]",False,False,True,True,7,11,im vi tây sừn
+-oU3z_vifz4_104910_113140,-oU3z_vifz4,0,interleukin,Interleukin,interleukin,6,6,True,exact,1,"[[6, 6]]",True,True,False,True,6,6,
+-oU3z_vifz4_255830_263560,-oU3z_vifz4,0,interleukin,Interleukin,interleukin,13,13,True,exact,2,"[[12, 12], [12, 13]]",False,True,True,False,,,
+-oU3z_vifz4_530420_544080,-oU3z_vifz4,0,interleukin,"interleukin,",interleukin,27,27,True,exact,1,"[[29, 30]]",True,False,True,True,29,30,interlukin
+-oU3z_vifz4_546710_555100,-oU3z_vifz4,0,interleukin,interleukin,interleukin,22,22,True,exact,1,"[[24, 25]]",True,False,True,True,24,25,interleukin
+-oU3z_vifz4_92860_101650,-oU3z_vifz4,0,interleukin,Interleukin,interleukin,25,25,True,exact,2,"[[25, 26], [26, 27]]",False,False,True,True,25,27,inter lukin
+00OLOmmxpI8_108380_116910,00OLOmmxpI8,0,gmail,Gmail,gmail,22,22,True,exact,1,"[[25, 26]]",True,False,True,True,25,26,gmail
+00OLOmmxpI8_2615060_2623250,00OLOmmxpI8,0,url,URL,url,13,13,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,False,,,
+00OLOmmxpI8_662860_671130,00OLOmmxpI8,0,intro,intro,intro,19,19,True,exact,2,"[[19, 20], [20, 21]]",False,False,True,True,19,21,in cho
+00OLOmmxpI8_87380_96440,00OLOmmxpI8,0,analytics,analytics,analytics,10,10,True,exact,1,"[[9, 10]]",True,False,True,True,9,10,organic
+06kfdxEtrhA_178790_185360,06kfdxEtrhA,0,vgic,VGIC,vgic,4,4,True,exact,4,"[[4, 5], [5, 6], [6, 7], [7, 8]]",False,False,True,True,4,8,vi gi ây xi
+06kfdxEtrhA_211870_220240,06kfdxEtrhA,0,vgic,VGIC,vgic,4,4,True,exact,4,"[[4, 5], [5, 6], [6, 7], [7, 8]]",False,False,True,True,4,8,vi gi ây xi
+06kfdxEtrhA_77800_85690,06kfdxEtrhA,0,vgic,VGIC,vgic,17,17,True,exact,6,"[[20, 21], [21, 22], [22, 23], [23, 24], [24, 25], [25, 26]]",False,False,True,False,,,
+09OGSRptb0M_1867390_1875420,09OGSRptb0M,0,automatically,automatically,automatically,20,20,True,exact,7,"[[20, 21], [21, 22], [22, 23], [23, 24], [24, 25], [25, 26], [26, 27]]",False,False,True,False,,,
+09OGSRptb0M_2547560_2555310,09OGSRptb0M,0,detection,detection,detection,8,8,True,exact,4,"[[8, 9], [9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+09OGSRptb0M_3655330_3665880,09OGSRptb0M,0,explorer,Explorer,explorer,21,21,True,exact,1,"[[21, 22]]",True,False,True,True,21,22,tay�pador
+09OGSRptb0M_6357980_6368060,09OGSRptb0M,0,php,PHP,php,9,9,True,exact,2,"[[11, 11], [11, 12]]",False,True,True,False,,,
+09OGSRptb0M_8689850_8699080,09OGSRptb0M,0,emoji,emoji,emoji,7,7,True,exact,1,"[[7, 8]]",True,False,True,True,7,8,emoji
+0ZncBG5llZc_1455780_1464070,0ZncBG5llZc,0,blend,blend,blend,20,20,True,exact,3,"[[19, 20], [20, 20], [20, 21]]",False,True,True,False,,,
+0ZncBG5llZc_382420_390760,0ZncBG5llZc,0,simulation,simulation,simulation,19,19,True,exact,3,"[[18, 19], [19, 20], [20, 21]]",False,False,True,True,18,21,sim lu xừn
+0ZncBG5llZc_634290_642050,0ZncBG5llZc,0,interaction,interaction,interaction,25,25,True,exact,2,"[[22, 23], [23, 24]]",False,False,True,False,,,
+1MebVx4_e8w_143730_150270,1MebVx4_e8w,0,looking,looking,looking,13,13,True,exact,4,"[[10, 11], [11, 11], [11, 12], [12, 12]]",False,True,True,False,,,
+1MebVx4_e8w_455070_460910,1MebVx4_e8w,0,look,look,look,4,4,True,exact,2,"[[4, 4], [4, 5]]",False,True,True,False,,,
+1MebVx4_e8w_614910_623310,1MebVx4_e8w,0,repeat,repeat,repeat,3,3,True,exact,8,"[[0, 0], [0, 1], [1, 1], [1, 2], [2, 2], [2, 3], [3, 3], [3, 4]]",False,True,True,False,,,
+1MebVx4_e8w_636220_645000,1MebVx4_e8w,0,understanding,understanding,understanding,20,20,True,exact,3,"[[19, 19], [20, 20], [20, 21]]",False,True,True,False,,,
+2f2ZF_0I9e0_1621910_1627820,2f2ZF_0I9e0,0,mechanical,mechanical,mechanical,6,6,True,exact,4,"[[6, 7], [7, 8], [8, 9], [9, 10]]",False,False,True,True,6,10,mê ken ni cô
+2f2ZF_0I9e0_2462910_2471780,2f2ZF_0I9e0,0,powerful,powerful,powerful,4,4,True,exact,2,"[[4, 5], [5, 6]]",False,False,True,True,4,6,power full
+2f2ZF_0I9e0_2485950_2491570,2f2ZF_0I9e0,0,decentralization,decentralization,decentralization,1,1,True,exact,3,"[[1, 2], [2, 3], [3, 4]]",False,False,True,True,1,4,de central ireland
+2f2ZF_0I9e0_296480_305760,2f2ZF_0I9e0,0,enough,enough,enough,13,13,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,False,,,
+2f2ZF_0I9e0_410840_418720,2f2ZF_0I9e0,0,ticket,ticket,ticket,25,25,True,exact,2,"[[26, 27], [27, 28]]",False,False,True,False,,,
+3KEILLTwABw_103290_112740,3KEILLTwABw,0,evergreen,evergreen,evergreen,15,15,True,exact,1,"[[17, 18]]",True,False,True,False,,,
+3KEILLTwABw_141690_150840,3KEILLTwABw,0,evergreen,evergreen,evergreen,6,6,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+3KEILLTwABw_221240_230590,3KEILLTwABw,0,evergreen,evergreen,evergreen,31,31,True,exact,1,"[[30, 31]]",True,False,True,False,,,
+3KEILLTwABw_360_7150,3KEILLTwABw,0,evergreen,evergreen,evergreen,13,13,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,False,,,
+3KEILLTwABw_91120_102910,3KEILLTwABw,0,evergreen,evergreen,evergreen,22,22,True,exact,4,"[[20, 20], [20, 21], [21, 21], [21, 22]]",False,True,True,False,,,
+3gb3kRznZ4E_174600_182580,3gb3kRznZ4E,0,abu,Abu,abu,27,27,True,exact,1,"[[30, 31]]",True,False,True,False,,,
+3gb3kRznZ4E_187050_196810,3gb3kRznZ4E,0,abu,"Abu,",abu,39,39,True,exact,1,"[[37, 38]]",True,False,True,True,37,38,bu
+3gb3kRznZ4E_197130_206150,3gb3kRznZ4E,0,abu,Abu,abu,29,29,True,exact,2,"[[28, 29], [29, 30]]",False,False,True,True,28,30,em mua
+3gb3kRznZ4E_206470_215040,3gb3kRznZ4E,0,abu,Abu,abu,38,38,True,exact,3,"[[36, 37], [37, 37], [38, 38]]",False,True,True,False,,,
+4S2rbBENpSs_1774820_1781330,4S2rbBENpSs,0,violin,violin,violin,13,13,True,exact,1,"[[12, 13]]",True,False,True,False,,,
+4S2rbBENpSs_2399910_2409150,4S2rbBENpSs,0,pivot,Pivot,pivot,9,9,True,exact,1,"[[7, 8]]",True,False,True,False,,,
+4S2rbBENpSs_4194580_4204380,4S2rbBENpSs,0,lms,LMS,lms,14,14,True,exact,1,"[[16, 17]]",True,False,True,True,16,17,oms
+4S2rbBENpSs_5736220_5744890,4S2rbBENpSs,0,ds,DS,ds,13,13,True,exact,1,"[[16, 17]]",True,False,True,True,15,17,tia ds
+5M-oyd-t1ks_529560_539160,5M-oyd-t1ks,0,functional,functional,functional,25,25,True,exact,4,"[[24, 25], [25, 26], [26, 27], [27, 28]]",False,False,True,False,,,
+5M-oyd-t1ks_551820_560450,5M-oyd-t1ks,0,implement,implement,implement,22,22,True,exact,2,"[[21, 22], [22, 23]]",False,False,True,False,,,
+5M-oyd-t1ks_698920_706670,5M-oyd-t1ks,0,listening,listening,listening,15,15,True,exact,5,"[[15, 16], [16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+5M-oyd-t1ks_858790_865990,5M-oyd-t1ks,0,assignment,assignment,assignment,16,16,True,exact,2,"[[16, 17], [17, 18]]",False,False,True,False,,,
+5M-oyd-t1ks_959740_970760,5M-oyd-t1ks,0,device,device,device,25,25,True,exact,1,"[[23, 24]]",True,False,True,True,23,24,diva
+5PRZQPZyqT0_34040_41640,5PRZQPZyqT0,0,can,can,can,4,4,True,exact,1,"[[4, 5]]",True,False,True,False,,,
+5PRZQPZyqT0_61760_70230,5PRZQPZyqT0,0,can,can.,can,28,28,True,exact,1,"[[28, 29]]",True,False,True,True,28,29,can
+5PRZQPZyqT0_8700_16190,5PRZQPZyqT0,0,can,can.,can,6,6,True,exact,1,"[[7, 8]]",True,False,True,True,7,8,cát
+5PstrnB2d_s_640040_648390,5PstrnB2d_s,0,dmg,DMG,dmg,14,14,True,exact,1,"[[15, 16]]",True,False,True,False,,,
+5PstrnB2d_s_690200_698270,5PstrnB2d_s,0,dmg,DMG,dmg,1,1,True,exact,2,"[[1, 2], [2, 3]]",False,False,True,False,,,
+61VGjWDjtRE_1998780_2007290,61VGjWDjtRE,0,promo,promo,promo,10,10,True,exact,2,"[[11, 12], [12, 13]]",False,False,True,False,,,
+61VGjWDjtRE_2081510_2090460,61VGjWDjtRE,0,overwhelming,overwhelming,overwhelming,14,14,True,exact,2,"[[14, 15], [15, 16]]",False,False,True,True,14,16,quá thiếu
+61VGjWDjtRE_765030_772680,61VGjWDjtRE,0,generator,generator,generator,3,3,True,exact,5,"[[3, 4], [4, 5], [5, 6], [6, 7], [7, 8]]",False,False,True,False,,,
+6HWGrVhBnoE_2688800_2697310,6HWGrVhBnoE,0,histamine,Histamine,histamine,18,18,True,exact,1,"[[17, 18]]",True,False,True,False,,,
+6HWGrVhBnoE_3785010_3792360,6HWGrVhBnoE,0,histamine,Histamine,histamine,1,1,True,exact,3,"[[1, 2], [2, 3], [3, 4]]",False,False,True,True,1,4,hít tà min
+6HWGrVhBnoE_4120570_4127240,6HWGrVhBnoE,0,histamine,Histamine,histamine,6,6,True,exact,3,"[[7, 8], [8, 9], [9, 10]]",False,False,True,True,7,10,hít xà min
+6HWGrVhBnoE_7429230_7438340,6HWGrVhBnoE,0,histamine,Histamine,histamine,11,11,True,exact,3,"[[11, 12], [12, 13], [13, 14]]",False,False,True,False,,,
+6HWGrVhBnoE_7528910_7539100,6HWGrVhBnoE,0,histamine,Histamine,histamine,10,10,True,exact,3,"[[10, 11], [11, 12], [12, 13]]",False,False,True,True,10,13,hít da min
+6LU4CiKmiQM_1335250_1343780,6LU4CiKmiQM,0,restrict,restrict,restrict,11,11,True,exact,1,"[[10, 11]]",True,False,True,True,10,11,trích
+6LU4CiKmiQM_1572370_1581220,6LU4CiKmiQM,0,picnic,picnic,picnic,3,3,True,exact,2,"[[3, 4], [4, 5]]",False,False,True,True,3,5,phích ních
+6LU4CiKmiQM_2004860_2013170,6LU4CiKmiQM,0,batch,batch,batch,24,24,True,exact,1,"[[24, 25]]",True,False,True,False,,,
+6LU4CiKmiQM_2057320_2069620,6LU4CiKmiQM,0,actively,actively,actively,28,28,True,exact,3,"[[30, 31], [31, 32], [32, 33]]",False,False,True,False,,,
+6LU4CiKmiQM_962350_971220,6LU4CiKmiQM,0,ai-generate,AI generate,ai generate,11,12,True,exact,1,"[[11, 13]]",True,False,True,True,11,13,ai charles
+6aAcmQaRFDU_427540_435190,6aAcmQaRFDU,0,gluten-free,gluten free,gluten-free,14,14,False,canonical,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+6aAcmQaRFDU_604330_612070,6aAcmQaRFDU,0,gluten-free,gluten free,gluten-free,9,9,False,canonical,1,"[[9, 10]]",True,False,True,True,9,10,glutonry
+6aAcmQaRFDU_690960_700070,6aAcmQaRFDU,0,gluten-free,gluten free,gluten-free,29,29,False,canonical,3,"[[30, 31], [31, 32], [32, 33]]",False,False,True,True,30,33,lưu tình phi
+6b8JOE-kwQA_704600_713190,6b8JOE-kwQA,0,weight,weight,weight,20,20,True,exact,2,"[[22, 22], [22, 23]]",False,True,True,False,,,
+6fFwOlXXDvA_3588330_3596320,6fFwOlXXDvA,0,invite,invite,invite,10,10,True,exact,2,"[[12, 13], [13, 14]]",False,False,True,True,12,14,in vai
+6fFwOlXXDvA_4101240_4112560,6fFwOlXXDvA,0,starting,starting,starting,32,32,True,exact,2,"[[31, 32], [32, 33]]",False,False,True,True,31,33,tà tinh
+6q9ZJcSoIVs_2452840_2460510,6q9ZJcSoIVs,0,monthly,monthly,monthly,18,18,True,exact,2,"[[19, 20], [20, 21]]",False,False,True,True,19,21,mân thi
+6qEZO420w40_160390_169150,6qEZO420w40,0,eye,eye,eye,39,39,True,exact,4,"[[38, 38], [38, 39], [39, 39], [39, 40]]",False,True,True,False,,,
+6qEZO420w40_241120_249130,6qEZO420w40,0,full-frame,full frame,full-frame,14,14,False,canonical,2,"[[18, 19], [19, 20]]",False,False,True,True,18,20,full frame
+6qEZO420w40_254500_263500,6qEZO420w40,0,full-frame,full frame,full frame,10,11,True,exact,1,"[[11, 13]]",True,False,True,False,,,
+7_nOgDLyL-g_149710_155980,7_nOgDLyL-g,0,high-end,high end,high-end,5,5,False,canonical,2,"[[5, 6], [6, 7]]",False,False,True,False,,,
+7_nOgDLyL-g_20980_32030,7_nOgDLyL-g,0,high-end,high end,high-end,32,32,False,canonical,1,"[[33, 34]]",True,False,True,False,,,
+7_nOgDLyL-g_29190_35650,7_nOgDLyL-g,0,high-end,high end,high-end,18,18,False,canonical,2,"[[19, 20], [20, 21]]",False,False,True,True,19,21,hai em
+7_nOgDLyL-g_70210_79650,7_nOgDLyL-g,0,high-end,high end,high-end,11,11,False,canonical,2,"[[11, 12], [12, 13]]",False,False,True,True,11,13,hai en
+7v59nZRffz0_111690_120280,7v59nZRffz0,0,updating,updating,updating,9,9,True,exact,2,"[[9, 10], [10, 11]]",False,False,True,False,,,
+7v59nZRffz0_309540_317610,7v59nZRffz0,0,scheduler,scheduler,scheduler,17,17,True,exact,1,"[[17, 18]]",True,False,True,False,,,
+7v59nZRffz0_336780_345730,7v59nZRffz0,0,scheduler,scheduler,scheduler,19,19,True,exact,1,"[[20, 21]]",True,False,True,True,20,21,scholes
+7v59nZRffz0_431950_440960,7v59nZRffz0,0,scheduler,scheduler,scheduler,21,21,True,exact,1,"[[22, 23]]",True,False,True,False,,,
+7v59nZRffz0_797620_806610,7v59nZRffz0,0,scheduler,scheduler,scheduler,23,23,True,exact,1,"[[23, 24]]",True,False,True,True,23,24,scholer
+7wKFSvLAV-I_194380_206380,7wKFSvLAV-I,0,generator,generator,generator,49,49,True,exact,4,"[[47, 48], [48, 49], [49, 50], [50, 51]]",False,False,True,False,,,
+7wKFSvLAV-I_262240_271690,7wKFSvLAV-I,0,generator,generator,generator,8,8,True,exact,3,"[[8, 9], [9, 10], [10, 11]]",False,False,True,False,,,
+7wKFSvLAV-I_271690_278010,7wKFSvLAV-I,0,square,Square,square,20,20,True,exact,1,"[[20, 21]]",True,False,True,False,,,
+7wKFSvLAV-I_342300_350220,7wKFSvLAV-I,0,square,Square,square,8,8,True,exact,3,"[[6, 6], [6, 7], [7, 7]]",False,True,True,False,,,
+8-G3a6D_OQQ_1014090_1020970,8-G3a6D_OQQ,0,terrible,terrible,terrible,8,8,True,exact,3,"[[8, 9], [9, 10], [10, 11]]",False,False,True,False,,,
+8-G3a6D_OQQ_840240_849610,8-G3a6D_OQQ,0,overwhelmed,overwhelmed,overwhelmed,16,16,True,exact,1,"[[17, 18]]",True,False,True,True,17,19,overwhelmed world
+80sz09haHzs_3255070_3264950,80sz09haHzs,0,pvc,PVC,pvc,16,16,True,exact,1,"[[14, 15]]",True,False,True,False,,,
+80sz09haHzs_501610_510220,80sz09haHzs,0,autodesk,autodesk,autodesk,6,6,True,exact,3,"[[6, 7], [7, 8], [8, 9]]",False,False,True,True,6,9,tốp đét ờ
+80sz09haHzs_593500_602070,80sz09haHzs,0,autodesk,autodesk,autodesk,2,2,True,exact,1,"[[4, 5]]",True,False,True,False,,,
+8UYnIsJV04s_1067130_1076140,8UYnIsJV04s,0,strictly,strictly,strictly,9,9,True,exact,3,"[[5, 5], [5, 6], [6, 6]]",False,True,True,False,,,
+8UYnIsJV04s_352140_361790,8UYnIsJV04s,0,undergraduate,undergraduate,undergraduate,31,31,True,exact,6,"[[34, 35], [35, 36], [36, 37], [37, 38], [38, 39], [39, 40]]",False,False,True,True,34,40,on đơ gờ ra chu ịch
+8UYnIsJV04s_514700_523110,8UYnIsJV04s,0,conduct,conduct,conduct,26,26,True,exact,3,"[[27, 28], [28, 29], [29, 30]]",False,False,True,False,,,
+8UYnIsJV04s_732290_739920,8UYnIsJV04s,0,undergraduate,undergraduate,undergraduate,4,4,True,exact,5,"[[4, 5], [5, 6], [6, 7], [7, 8], [8, 9]]",False,False,True,True,4,9,anh tên ga chu ệt
+8UYnIsJV04s_805870_811540,8UYnIsJV04s,0,difference,difference,difference,4,4,True,exact,3,"[[4, 5], [5, 6], [6, 7]]",False,False,True,False,,,
+8k_oXIzfxjc_1348160_1354870,8k_oXIzfxjc,0,confession,confession,confession,23,23,True,exact,3,"[[22, 23], [23, 24], [24, 25]]",False,False,True,True,22,25,con phét sần
+8k_oXIzfxjc_2443700_2450650,8k_oXIzfxjc,0,survival,Survival,survival,9,9,True,exact,3,"[[9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+8k_oXIzfxjc_2456810_2464940,8k_oXIzfxjc,0,survival,Survival,survival,5,5,True,exact,3,"[[5, 6], [6, 7], [7, 8]]",False,False,True,False,,,
+8k_oXIzfxjc_733400_742190,8k_oXIzfxjc,0,romantic,Romantic,romantic,15,15,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,False,,,
+8q8aY3pegwE_1184830_1192800,8q8aY3pegwE,0,forever,forever,forever,26,26,True,exact,1,"[[25, 26]]",True,False,True,False,,,
+8q8aY3pegwE_908860_919400,8q8aY3pegwE,0,recorder,recorder,recorder,20,20,True,exact,3,"[[25, 26], [26, 27], [27, 28]]",False,False,True,False,,,
+8q8aY3pegwE_919430_929840,8q8aY3pegwE,0,recorder,recorder,recorder,21,21,True,exact,3,"[[28, 29], [29, 30], [30, 31]]",False,False,True,False,,,
+8q8aY3pegwE_957930_969530,8q8aY3pegwE,0,alarm,Alarm,alarm,36,36,True,exact,2,"[[37, 38], [38, 39]]",False,False,True,False,,,
+8q8aY3pegwE_969630_977730,8q8aY3pegwE,0,alarm,alarm,alarm,24,24,True,exact,2,"[[24, 25], [25, 26]]",False,False,True,True,24,26,ờ làm
+92HGBDfKCts_102950_110500,92HGBDfKCts,0,wrap-up,wrap up,wrap up,2,3,True,exact,1,"[[2, 4]]",True,False,True,True,2,4,grab ắp
+92HGBDfKCts_162740_169210,92HGBDfKCts,0,wrap-up,wrap up,wrap up,5,6,True,exact,4,"[[4, 5], [4, 6], [5, 5], [5, 6]]",False,True,True,False,,,
+9hZDYT6R2bg_38830_45280,9hZDYT6R2bg,0,zr,ZR,zr,10,10,True,exact,5,"[[10, 11], [11, 12], [12, 13], [13, 14], [14, 15]]",False,False,True,False,,,
+9hZDYT6R2bg_422440_430430,9hZDYT6R2bg,0,zr,ZR,zr,16,16,True,exact,4,"[[15, 16], [16, 17], [17, 18], [18, 19]]",False,False,True,False,,,
+A5uyAJYjQ1o_129170_137900,A5uyAJYjQ1o,0,safe,safe,safe,7,7,True,exact,1,"[[7, 8]]",True,False,True,True,7,8,xây
+A5uyAJYjQ1o_1507170_1514890,A5uyAJYjQ1o,0,explorer,explorer,explorer,4,4,True,exact,1,"[[4, 5]]",True,False,True,False,,,
+A5uyAJYjQ1o_2304750_2314220,A5uyAJYjQ1o,0,homework,Homework,homework,6,6,True,exact,2,"[[6, 7], [7, 8]]",False,False,True,True,6,8,hôm ổn
+A5uyAJYjQ1o_275780_284790,A5uyAJYjQ1o,0,alarm,alarm,alarm,16,16,True,exact,4,"[[15, 15], [15, 16], [16, 16], [16, 17]]",False,True,True,False,,,
+A5uyAJYjQ1o_289190_300920,A5uyAJYjQ1o,0,proactive,proactive,proactive,24,24,True,exact,1,"[[23, 24]]",True,False,True,False,,,
+BL9Zhs3FYME_2072980_2082410,BL9Zhs3FYME,0,millennial,millennial,millennial,30,30,True,exact,1,"[[30, 31]]",True,False,True,True,30,31,melania
+BL9Zhs3FYME_2088870_2099100,BL9Zhs3FYME,0,impress,impress,impress,20,20,True,exact,2,"[[20, 21], [21, 22]]",False,False,True,True,20,22,im rét
+BL9Zhs3FYME_277970_286580,BL9Zhs3FYME,0,homework,homework,homework,6,6,True,exact,2,"[[7, 8], [8, 9]]",False,False,True,True,7,9,hôm qua
+BL9Zhs3FYME_752390_760160,BL9Zhs3FYME,0,walk,Walk,walk,6,6,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+BPrLL68AlC8_3061240_3069130,BPrLL68AlC8,0,secure,Secure,secure,34,34,True,exact,6,"[[36, 37], [37, 38], [38, 39], [39, 40], [40, 41], [41, 42]]",False,False,True,False,,,
+BPrLL68AlC8_3530180_3543920,BPrLL68AlC8,0,otc,OTC,otc,38,38,True,exact,4,"[[41, 42], [42, 43], [43, 44], [44, 45]]",False,False,True,True,41,45,âu ti xi ờ
+BPrLL68AlC8_3892970_3904160,BPrLL68AlC8,0,reputation,reputation,reputation,16,16,True,exact,4,"[[16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,True,16,20,vê tu tây sừn
+BPrLL68AlC8_499020_511580,BPrLL68AlC8,0,monopoly,monopoly,monopoly,28,28,True,exact,4,"[[30, 31], [31, 32], [32, 33], [33, 34]]",False,False,True,True,30,34,món o po lì
+BULnCUP5fMM_31400_39150,BULnCUP5fMM,0,started,started,started,20,20,True,exact,1,"[[18, 18]]",True,True,False,False,,,
+BemWyXaYNW0_1721230_1728750,BemWyXaYNW0,0,allocate,allocate,allocate,11,11,True,exact,2,"[[10, 11], [11, 12]]",False,False,True,False,,,
+BiLkSAami18_1323890_1332300,BiLkSAami18,0,squat,squat,squat,14,14,True,exact,1,"[[14, 15]]",True,False,True,False,,,
+BiLkSAami18_1442170_1449050,BiLkSAami18,0,surfing,surfing,surfing,19,19,True,exact,1,"[[20, 21]]",True,False,True,False,,,
+BiLkSAami18_1536820_1546550,BiLkSAami18,0,therapy,therapy,therapy,16,16,True,exact,3,"[[14, 14], [14, 15], [15, 15]]",False,True,True,False,,,
+BiLkSAami18_1592150_1600790,BiLkSAami18,0,therapy,therapy,therapy,6,6,True,exact,4,"[[5, 5], [5, 6], [6, 6], [6, 7]]",False,True,True,False,,,
+BkNYjXaTo4U_1198850_1208580,BkNYjXaTo4U,0,recap,recap,recap,20,20,True,exact,2,"[[19, 20], [20, 21]]",False,False,True,True,19,21,rét cát
+BkNYjXaTo4U_2650580_2659380,BkNYjXaTo4U,0,cancel,cancel,cancel,18,18,True,exact,2,"[[22, 23], [23, 24]]",False,False,True,False,,,
+BkNYjXaTo4U_3768050_3774310,BkNYjXaTo4U,0,caption,caption,caption,6,6,True,exact,2,"[[6, 7], [7, 8]]",False,False,True,True,6,8,cáp sần
+BkNYjXaTo4U_4270250_4278460,BkNYjXaTo4U,0,secret,Secret,secret,17,17,True,exact,2,"[[18, 19], [19, 20]]",False,False,True,True,18,20,si chít
+BkNYjXaTo4U_4581860_4591450,BkNYjXaTo4U,0,pilot,pilot,pilot,37,37,True,exact,1,"[[35, 36]]",True,False,True,True,35,36,palace
+BtpJsFejToI_1618020_1627340,BtpJsFejToI,0,warehouse,warehouse,warehouse,22,22,True,exact,2,"[[22, 23], [23, 24]]",False,False,True,True,22,24,que hao
+BtpJsFejToI_218050_227220,BtpJsFejToI,0,highway,Highway,highway,8,8,True,exact,4,"[[8, 9], [9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+BtpJsFejToI_729090_736880,BtpJsFejToI,0,cabinet,cabinet,cabinet,8,8,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,False,,,
+C9iOPQxstzE_1440450_1448610,C9iOPQxstzE,0,currency,Currency,currency,7,7,True,exact,1,"[[7, 7]]",True,True,False,False,,,
+C9iOPQxstzE_920160_928870,C9iOPQxstzE,0,scanner,scanner,scanner,10,10,True,exact,1,"[[10, 11]]",True,False,True,False,,,
+CScYDph94BQ_2389580_2398450,CScYDph94BQ,0,predictive,predictive,predictive,16,16,True,exact,2,"[[16, 16], [16, 17]]",False,True,True,False,,,
+CScYDph94BQ_3103290_3111720,CScYDph94BQ,0,llm,LLM,llm,5,5,True,exact,3,"[[5, 6], [6, 7], [7, 8]]",False,False,True,True,5,8,lời lờ mờ
+CScYDph94BQ_3840280_3848790,CScYDph94BQ,0,latency,latency,latency,12,12,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,True,13,16,lấy tờ xi
+CZGLbyzuD1w_2051380_2061840,CZGLbyzuD1w,0,dedicate,dedicate,dedicate,24,24,True,exact,1,"[[23, 24]]",True,False,True,False,,,
+CZGLbyzuD1w_2163650_2171530,CZGLbyzuD1w,0,facebooker,Facebooker,facebooker,30,30,True,exact,3,"[[34, 35], [35, 36], [36, 37]]",False,False,True,True,34,37,phết búc cờ
+CZGLbyzuD1w_3068370_3077890,CZGLbyzuD1w,0,merchandise,merchandise,merchandise,4,4,True,exact,4,"[[4, 5], [5, 6], [6, 7], [7, 8]]",False,False,True,True,4,8,ờ mơ trừn đai
+CZGLbyzuD1w_3731420_3740210,CZGLbyzuD1w,0,growing,growing,growing,27,27,True,exact,1,"[[27, 28]]",True,False,True,True,27,28,goeing
+D7DDIzEdMZs_107650_116860,D7DDIzEdMZs,0,gmo,GMO,gmo,8,8,True,exact,3,"[[7, 8], [8, 8], [8, 9]]",False,True,True,False,,,
+D7DDIzEdMZs_258430_266900,D7DDIzEdMZs,0,gmo,GMO,gmo,9,9,True,exact,2,"[[9, 10], [10, 11]]",False,False,True,True,9,11,r mo
+D7DDIzEdMZs_295680_304130,D7DDIzEdMZs,0,gmo,GMO,gmo,18,18,True,exact,1,"[[18, 19]]",True,False,True,False,,,
+DTtKl8ECQuc_115640_124850,DTtKl8ECQuc,0,plc,PLC,plc,12,12,True,exact,3,"[[11, 12], [12, 13], [13, 14]]",False,False,True,True,11,14,pê là xê
+DTtKl8ECQuc_26400_33720,DTtKl8ECQuc,0,robotic,robotic,robotic,21,21,True,exact,4,"[[19, 20], [20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+DTtKl8ECQuc_333490_341730,DTtKl8ECQuc,0,pause,pause,pause,9,9,True,exact,1,"[[9, 10]]",True,False,True,True,9,10,post
+DTtKl8ECQuc_499910_512800,DTtKl8ECQuc,0,plc,PLC,plc,37,37,True,exact,3,"[[41, 42], [42, 43], [43, 44]]",False,False,True,True,41,44,pê lờ xê
+DbNrMbyxGeI_3393390_3402100,DbNrMbyxGeI,0,rotation,rotation,rotation,13,13,True,exact,1,"[[13, 14]]",True,False,True,False,,,
+DbNrMbyxGeI_451450_459740,DbNrMbyxGeI,0,luckily,luckily,luckily,2,2,True,exact,2,"[[1, 2], [2, 2]]",False,True,True,False,,,
+EXgpjzX4m6I_124810_131300,EXgpjzX4m6I,0,treatment,treatment,treatment,9,9,True,exact,1,"[[6, 7]]",True,False,True,True,6,7,tweet
+EXgpjzX4m6I_180510_187320,EXgpjzX4m6I,0,lotion,Lotion,lotion,21,21,True,exact,1,"[[22, 23]]",True,False,True,False,,,
+EXgpjzX4m6I_341060_353970,EXgpjzX4m6I,0,pump,pump,pump,13,13,True,exact,1,"[[15, 16]]",True,False,True,True,15,16,phăm
+EXgpjzX4m6I_341060_353970,EXgpjzX4m6I,1,acid,Acid,acid,43,43,True,exact,1,"[[49, 50]]",True,False,True,False,,,
+EXgpjzX4m6I_56670_67160,EXgpjzX4m6I,0,lotion,Lotion,lotion,14,14,True,exact,2,"[[14, 15], [15, 16]]",False,False,True,False,,,
+EYm42ElXIAM_1021810_1028880,EYm42ElXIAM,0,birthday,birthday,birthday,2,2,True,exact,2,"[[2, 3], [3, 4]]",False,False,True,False,,,
+EYm42ElXIAM_1782090_1793140,EYm42ElXIAM,0,studying,studying,studying,9,9,True,exact,3,"[[3, 3], [3, 4], [4, 4]]",False,True,True,False,,,
+EYm42ElXIAM_246750_256520,EYm42ElXIAM,0,past,past,past,12,12,True,exact,1,"[[12, 13]]",True,False,True,True,12,13,pát
+EeEaCG-vgHE_2592050_2600720,EeEaCG-vgHE,0,bottom-up,bottom up,bottom up,10,11,True,exact,6,"[[11, 13], [11, 14], [11, 15], [12, 14], [12, 15], [13, 15]]",False,False,True,False,,,
+EeEaCG-vgHE_2711670_2719660,EeEaCG-vgHE,0,ignore,ignore,ignore,4,4,True,exact,2,"[[4, 5], [5, 6]]",False,False,True,False,,,
+EeEaCG-vgHE_3233430_3239980,EeEaCG-vgHE,0,lose,lose,lose,7,7,True,exact,2,"[[5, 6], [6, 6]]",False,True,True,False,,,
+EeEaCG-vgHE_900680_908410,EeEaCG-vgHE,0,ignore,ignore,ignore,3,3,True,exact,3,"[[3, 4], [4, 5], [5, 6]]",False,False,True,False,,,
+EeEaCG-vgHE_907810_915000,EeEaCG-vgHE,0,specialized,specialized,specialized,22,22,True,exact,3,"[[27, 28], [28, 29], [29, 30]]",False,False,True,False,,,
+Ef9FBQSGkzw_528170_537650,Ef9FBQSGkzw,0,speech,Speech,speech,20,20,True,exact,5,"[[19, 20], [20, 21], [21, 22], [22, 23], [23, 24]]",False,False,True,False,,,
+Ef9FBQSGkzw_548500_557010,Ef9FBQSGkzw,0,pte,PTE,pte,5,5,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+Ef9FBQSGkzw_823610_831940,Ef9FBQSGkzw,0,playful,playful,playful,5,5,True,exact,2,"[[7, 8], [8, 9]]",False,False,True,True,7,9,ly phủ
+Ef9FBQSGkzw_853890_861750,Ef9FBQSGkzw,0,replay,replay,replay,1,1,True,exact,2,"[[1, 2], [2, 3]]",False,False,True,True,1,3,ri thuấy
+Ef9FBQSGkzw_968750_976440,Ef9FBQSGkzw,0,geography,geography,geography,1,1,True,exact,1,"[[1, 2]]",True,False,True,True,1,2,geography
+EpugllV1xQg_1366970_1375320,EpugllV1xQg,0,percentage,percentage,percentage,28,28,True,exact,1,"[[29, 30]]",True,False,True,False,,,
+EpugllV1xQg_2344320_2352140,EpugllV1xQg,0,backlog,backlog,backlog,26,26,True,exact,1,"[[26, 27]]",True,False,True,True,26,27,block
+EpugllV1xQg_3144640_3153290,EpugllV1xQg,0,agentic,Agentic,agentic,23,23,True,exact,4,"[[26, 27], [27, 28], [28, 29], [29, 30]]",False,False,True,True,26,30,ây dhen tý ây
+EpugllV1xQg_3333540_3341770,EpugllV1xQg,0,recording,recording,recording,45,45,True,exact,4,"[[44, 45], [45, 46], [46, 47], [47, 48]]",False,False,True,False,,,
+EpugllV1xQg_3546710_3555760,EpugllV1xQg,0,risk-on,risk on,risk on,7,8,True,exact,1,"[[7, 9]]",True,False,True,False,,,
+FEQtQ1-wW2w_14900_23300,FEQtQ1-wW2w,0,multiple,multiple,multiple,27,27,True,exact,4,"[[31, 32], [32, 33], [33, 34], [34, 35]]",False,False,True,False,,,
+FEQtQ1-wW2w_2380_10920,FEQtQ1-wW2w,0,officer,Officer,officer,7,7,True,exact,1,"[[8, 9]]",True,False,True,False,,,
+FEQtQ1-wW2w_460850_469240,FEQtQ1-wW2w,0,retention,retention,retention,7,7,True,exact,1,"[[7, 8]]",True,False,True,True,7,8,triton
+FEQtQ1-wW2w_848090_856840,FEQtQ1-wW2w,0,placement,placement,placement,4,4,True,exact,1,"[[4, 5]]",True,False,True,False,,,
+FEQtQ1-wW2w_985490_993790,FEQtQ1-wW2w,0,bidding,bidding,bidding,8,8,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,True,13,15,biết đinh
+G72WoFglJoY_1409400_1418010,G72WoFglJoY,0,oecd,OECD,oecd,43,43,True,exact,4,"[[44, 45], [45, 46], [46, 47], [47, 48]]",False,False,True,True,44,48,âu vi xi đi
+G72WoFglJoY_1611910_1619220,G72WoFglJoY,0,million,million,million,15,15,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,True,15,17,my liền
+G72WoFglJoY_226030_233050,G72WoFglJoY,0,mou,MOU,mou,17,17,True,exact,3,"[[17, 18], [18, 19], [19, 20]]",False,False,True,True,17,20,em âu bưu
+G72WoFglJoY_2425070_2439160,G72WoFglJoY,0,consolidation,Consolidation,consolidation,33,33,True,exact,5,"[[36, 37], [37, 38], [38, 39], [39, 40], [40, 41]]",False,False,True,False,,,
+G72WoFglJoY_247900_255660,G72WoFglJoY,0,irgc,IRGC,irgc,12,12,True,exact,4,"[[12, 13], [13, 14], [14, 15], [15, 16]]",False,False,True,True,12,16,ai ai ri xi
+GqED3DSdLxc_2424400_2433530,GqED3DSdLxc,0,dd,DD,dd,20,20,True,exact,6,"[[17, 17], [17, 18], [18, 18], [18, 19], [19, 19], [19, 20]]",False,True,True,False,,,
+GqED3DSdLxc_2497650_2505540,GqED3DSdLxc,0,remotely,remotely,remotely,3,3,True,exact,3,"[[3, 4], [4, 5], [5, 6]]",False,False,True,True,3,6,rí mút lì
+GqED3DSdLxc_3454690_3460440,GqED3DSdLxc,0,implication,implication,implication,2,2,True,exact,3,"[[2, 3], [3, 4], [4, 5]]",False,False,True,False,,,
+GqED3DSdLxc_6254590_6262350,GqED3DSdLxc,0,interpersonal,interpersonal,interpersonal,14,14,True,exact,1,"[[13, 14]]",True,False,True,False,,,
+GqED3DSdLxc_844220_850660,GqED3DSdLxc,0,consolidation,consolidation,consolidation,16,16,True,exact,6,"[[19, 20], [20, 21], [21, 22], [22, 23], [23, 24], [24, 25]]",False,False,True,False,,,
+H6oADNBIr98_118510_126430,H6oADNBIr98,0,verbal,"verbal,",verbal,9,9,True,exact,2,"[[9, 10], [10, 11]]",False,False,True,False,,,
+H6oADNBIr98_204570_211010,H6oADNBIr98,0,verbal,verbal,verbal,6,6,True,exact,2,"[[6, 7], [7, 8]]",False,False,True,True,6,8,vô bồ
+H6oADNBIr98_225850_233900,H6oADNBIr98,0,verbal,verbal,verbal,6,6,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+H6oADNBIr98_86480_97430,H6oADNBIr98,0,verbal,"verbal,",verbal,23,23,True,exact,2,"[[27, 28], [28, 29]]",False,False,True,True,27,29,bo bồ
+H7xp84TrRoA_161120_169670,H7xp84TrRoA,0,receivable,receivable,receivable,15,15,True,exact,3,"[[17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+H7xp84TrRoA_191700_200390,H7xp84TrRoA,0,receivable,receivable,receivable,18,18,True,exact,4,"[[19, 20], [20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+H7xp84TrRoA_2523540_2532400,H7xp84TrRoA,0,receivable,receivable,receivable,19,19,True,exact,1,"[[17, 17]]",True,True,False,False,,,
+H7xp84TrRoA_2537570_2546480,H7xp84TrRoA,0,receivable,receivable,receivable,21,21,True,exact,3,"[[25, 26], [26, 27], [27, 28]]",False,False,True,False,,,
+H7xp84TrRoA_2547790_2556060,H7xp84TrRoA,0,receivable,receivable.,receivable,14,14,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,False,,,
+HhsSywvyHG8_1002500_1011270,HhsSywvyHG8,0,long-form,Long form,long form,22,23,True,exact,3,"[[22, 24], [22, 25], [22, 26]]",False,False,True,False,,,
+HhsSywvyHG8_1478210_1486260,HhsSywvyHG8,0,closing,closing,closing,13,13,True,exact,4,"[[11, 12], [12, 13], [13, 14], [14, 15]]",False,False,True,False,,,
+HhsSywvyHG8_1941800_1951500,HhsSywvyHG8,0,verb,verb,verb,25,25,True,exact,3,"[[21, 21], [21, 22], [22, 22]]",False,True,True,False,,,
+HhsSywvyHG8_551730_561600,HhsSywvyHG8,0,sometime,sometimes,sometimes,20,20,True,exact,2,"[[20, 21], [21, 22]]",False,False,True,False,,,
+HruTXd27msg_2456620_2463290,HruTXd27msg,0,hallucinate,hallucinate,hallucinate,18,18,True,exact,2,"[[19, 20], [20, 21]]",False,False,True,True,19,21,hello sinnes
+HruTXd27msg_6363440_6370430,HruTXd27msg,0,previous,previous,previous,1,1,True,exact,4,"[[1, 2], [2, 3], [3, 4], [4, 5]]",False,False,True,False,,,
+HruTXd27msg_6595750_6601980,HruTXd27msg,0,methodology,methodology,methodology,7,7,True,exact,3,"[[8, 9], [9, 10], [10, 11]]",False,False,True,False,,,
+JFc5rlJQmzA_2910720_2918570,JFc5rlJQmzA,0,jet,Jet,jet,15,15,True,exact,1,"[[16, 17]]",True,False,True,False,,,
+JFc5rlJQmzA_3272000_3281940,JFc5rlJQmzA,0,former,former,former,25,25,True,exact,2,"[[28, 29], [29, 30]]",False,False,True,True,28,30,pho mờ
+JFc5rlJQmzA_3525090_3534170,JFc5rlJQmzA,0,fast-track,fast track,fast track,9,10,True,exact,1,"[[9, 11]]",True,False,True,True,9,11,phát trách
+JPpZtvy7vzA_5415690_5423390,JPpZtvy7vzA,0,enhance,enhance,enhance,32,32,True,exact,2,"[[34, 35], [35, 36]]",False,False,True,True,34,36,in hai
+JPpZtvy7vzA_5449870_5459560,JPpZtvy7vzA,0,customized,customized,customized,9,9,True,exact,3,"[[10, 11], [11, 12], [12, 13]]",False,False,True,False,,,
+JPpZtvy7vzA_758260_767120,JPpZtvy7vzA,0,polo,polo,polo,30,30,True,exact,1,"[[28, 29]]",True,False,True,False,,,
+JdgGA5BN8mY_13240_22630,JdgGA5BN8mY,0,hypertrophy,hypertrophy,hypertrophy,27,27,True,exact,4,"[[24, 25], [25, 26], [26, 27], [27, 28]]",False,False,True,True,24,28,hai pư trô phi
+JdgGA5BN8mY_23410_33340,JdgGA5BN8mY,0,hypertrophy,hypertrophy,hypertrophy,34,34,True,exact,4,"[[32, 33], [33, 34], [34, 35], [35, 36]]",False,False,True,True,32,36,hai pơ trô phi
+JdgGA5BN8mY_244960_253330,JdgGA5BN8mY,0,hypertrophy,hypertrophy,hypertrophy,19,19,True,exact,3,"[[18, 19], [19, 20], [20, 21]]",False,False,True,True,18,21,hybrid châu phi
+JdgGA5BN8mY_70660_77750,JdgGA5BN8mY,0,hypertrophy,hypertrophy,hypertrophy,16,16,True,exact,4,"[[16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,True,16,20,hai cơ trô phi
+JdgGA5BN8mY_91320_102980,JdgGA5BN8mY,0,hypertrophy,hyper trophy,hypertrophy,28,28,False,canonical,4,"[[29, 30], [30, 31], [31, 32], [32, 33]]",False,False,True,False,,,
+Je9rwUiUSi4_1411150_1420140,Je9rwUiUSi4,0,establish,establish,establish,11,11,True,exact,2,"[[11, 12], [12, 13]]",False,False,True,True,11,13,xác định
+Je9rwUiUSi4_1690820_1698670,Je9rwUiUSi4,0,budgeting,budgeting,budgeting,16,16,True,exact,3,"[[17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+Je9rwUiUSi4_2405870_2413920,Je9rwUiUSi4,0,budgeting,budgeting,budgeting,4,4,True,exact,3,"[[4, 5], [5, 6], [6, 7]]",False,False,True,True,4,7,bắt chuyện tênh
+Je9rwUiUSi4_2428520_2437090,Je9rwUiUSi4,0,forever,forever,forever,30,30,True,exact,3,"[[26, 27], [27, 28], [28, 29]]",False,False,True,True,26,29,for e vờ
+JiQYZ3DMJLo_1496110_1504940,JiQYZ3DMJLo,0,preference,preference,preference,7,7,True,exact,2,"[[6, 7], [7, 7]]",False,True,True,False,,,
+JiQYZ3DMJLo_1525130_1532220,JiQYZ3DMJLo,0,preference,preference,preference,4,4,True,exact,2,"[[4, 5], [5, 6]]",False,False,True,False,,,
+JiQYZ3DMJLo_1639620_1648190,JiQYZ3DMJLo,0,ultra,Ultra,ultra,20,20,True,exact,4,"[[21, 22], [22, 23], [23, 24], [24, 25]]",False,False,True,False,,,
+JiQYZ3DMJLo_3397840_3407200,JiQYZ3DMJLo,0,etc,ETC,etc,10,10,True,exact,2,"[[10, 11], [11, 12]]",False,False,True,False,,,
+JiQYZ3DMJLo_486830_495760,JiQYZ3DMJLo,0,mercedes-benz,Mercedes-Benz,mercedes-benz,7,7,True,exact,3,"[[7, 8], [8, 9], [9, 10]]",False,False,True,False,,,
+KmOKQS9u-90_28900_38630,KmOKQS9u-90,0,implementation,implementation,implementation,11,11,True,exact,6,"[[11, 12], [12, 13], [13, 14], [14, 15], [15, 16], [16, 17]]",False,False,True,True,11,17,im phờ lơ mừn tây sừn
+KmOKQS9u-90_377200_385340,KmOKQS9u-90,0,stories,Stories,stories,22,22,True,exact,1,"[[22, 23]]",True,False,True,True,22,23,stories
+KmOKQS9u-90_732260_740530,KmOKQS9u-90,0,backlog,backlog,backlog,27,27,True,exact,1,"[[27, 28]]",True,False,True,False,,,
+KnTV-WPLSno_2465600_2473430,KnTV-WPLSno,0,monetize,monetize,monetize,8,8,True,exact,1,"[[9, 10]]",True,False,True,True,9,10,monétai
+KnTV-WPLSno_4775130_4784660,KnTV-WPLSno,0,transferable,transferable,transferable,16,16,True,exact,3,"[[12, 13], [13, 14], [14, 15]]",False,False,True,False,,,
+KnTV-WPLSno_5882140_5891630,KnTV-WPLSno,0,span,span,span,20,20,True,exact,3,"[[20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+LKK61xH_pAI_1237190_1244620,LKK61xH_pAI,0,false,false,false,13,13,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,False,,,
+LKK61xH_pAI_1393110_1400920,LKK61xH_pAI,0,concern,concern,concern,17,17,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,True,15,17,cần sơn
+LKK61xH_pAI_1731130_1737060,LKK61xH_pAI,0,reaction,reaction,reaction,15,15,True,exact,2,"[[14, 15], [15, 16]]",False,False,True,False,,,
+LKK61xH_pAI_309140_316940,LKK61xH_pAI,0,pairing,pairing,pairing,22,22,True,exact,2,"[[21, 21], [21, 22]]",False,True,True,False,,,
+LKK61xH_pAI_396800_406780,LKK61xH_pAI,0,solving,solving,solving,28,28,True,exact,3,"[[27, 28], [28, 29], [29, 30]]",False,False,True,False,,,
+LU0b5XyucCo_1412960_1422200,LU0b5XyucCo,0,implementation,implementation,implementation,23,23,True,exact,4,"[[22, 23], [23, 24], [24, 25], [25, 26]]",False,False,True,False,,,
+LU0b5XyucCo_1688340_1699550,LU0b5XyucCo,0,reporter,reporter,reporter,34,34,True,exact,4,"[[34, 35], [35, 36], [36, 37], [37, 38]]",False,False,True,True,34,38,ruyền bọt to thì
+LU0b5XyucCo_2157360_2167930,LU0b5XyucCo,0,one-on-one,One on one,one on one,41,43,True,exact,1,"[[41, 44]]",True,False,True,True,41,44,quanh năm qua
+LU0b5XyucCo_849730_859360,LU0b5XyucCo,0,hierarchy,hierarchy,hierarchy,23,23,True,exact,2,"[[15, 15], [15, 16]]",False,True,True,False,,,
+LV9N4vRi5OM_1225030_1234190,LV9N4vRi5OM,0,flexibility,flexibility,flexibility,5,5,True,exact,4,"[[5, 6], [6, 7], [7, 8], [8, 9]]",False,False,True,True,5,9,phấn ri bơ đi
+LV9N4vRi5OM_242330_249580,LV9N4vRi5OM,0,semiconductor,semiconductor,semiconductor,14,14,True,exact,4,"[[14, 15], [15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+LV9N4vRi5OM_4044930_4052290,LV9N4vRi5OM,0,directly,directly,directly,10,10,True,exact,2,"[[10, 11], [11, 12]]",False,False,True,False,,,
+LV9N4vRi5OM_4082070_4089790,LV9N4vRi5OM,0,intentionally,intentionally,intentionally,12,12,True,exact,1,"[[13, 14]]",True,False,True,False,,,
+LV9N4vRi5OM_419900_428960,LV9N4vRi5OM,0,high-end,high end,high-end,38,38,False,canonical,2,"[[37, 38], [38, 39]]",False,False,True,False,,,
+LYC5v5QZnWE_185200_194430,LYC5v5QZnWE,0,insert,insert,insert,18,18,True,exact,2,"[[18, 19], [19, 20]]",False,False,True,True,18,20,in sệt
+LYC5v5QZnWE_223790_231960,LYC5v5QZnWE,0,automatic,automatic,automatic,8,8,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,False,,,
+LYC5v5QZnWE_241060_248990,LYC5v5QZnWE,0,graphic,graphic,graphic,15,15,True,exact,1,"[[18, 19]]",True,False,True,False,,,
+LYC5v5QZnWE_270940_278290,LYC5v5QZnWE,0,matrix,matrix,matrix,13,13,True,exact,1,"[[12, 12]]",True,True,False,False,,,
+LnVkCresilw_1237110_1246060,LnVkCresilw,0,average,average,average,9,9,True,exact,3,"[[6, 7], [7, 8], [8, 9]]",False,False,True,True,6,9,a bờ rếch
+LnVkCresilw_1889190_1897300,LnVkCresilw,0,open-minded,Open minded,open-minded,3,3,False,canonical,3,"[[3, 4], [4, 5], [5, 6]]",False,False,True,False,,,
+LnVkCresilw_545710_553340,LnVkCresilw,0,responsibility,responsibility,responsibility,6,6,True,exact,5,"[[6, 7], [7, 8], [8, 9], [9, 10], [10, 11]]",False,False,True,True,6,11,phếp pón xi pi đi
+LnVkCresilw_582920_591220,LnVkCresilw,0,open-minded,Open minded,open-minded,10,10,False,canonical,1,"[[10, 11]]",True,False,True,False,,,
+MR_owzS8ccc_2010700_2020830,MR_owzS8ccc,0,condition,condition,condition,21,21,True,exact,3,"[[19, 20], [20, 21], [21, 22]]",False,False,True,True,19,22,con đít sừn
+MR_owzS8ccc_2413880_2423380,MR_owzS8ccc,0,popular,popular,popular,27,27,True,exact,2,"[[26, 27], [27, 28]]",False,False,True,True,26,28,bóp lừa
+MR_owzS8ccc_2483100_2495740,MR_owzS8ccc,0,misleading,misleading,misleading,21,21,True,exact,6,"[[24, 25], [25, 26], [26, 27], [27, 28], [28, 29], [29, 30]]",False,False,True,False,,,
+MR_owzS8ccc_2520500_2529410,MR_owzS8ccc,0,confidential,confidential,confidential,16,16,True,exact,4,"[[16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+MR_owzS8ccc_2616880_2629300,MR_owzS8ccc,0,recognize,recognize,recognize,33,33,True,exact,3,"[[34, 35], [35, 36], [36, 37]]",False,False,True,True,34,37,rách con lai
+MjYRzSZ-qkQ_1242960_1251770,MjYRzSZ-qkQ,0,scanner,scanner,scanner,26,26,True,exact,3,"[[25, 26], [26, 27], [27, 28]]",False,False,True,False,,,
+MjYRzSZ-qkQ_1540100_1548190,MjYRzSZ-qkQ,0,scanner,scanner,scanner,24,24,True,exact,3,"[[26, 27], [27, 28], [28, 29]]",False,False,True,True,26,29,s ken nơ
+MjYRzSZ-qkQ_1784630_1793120,MjYRzSZ-qkQ,0,scanner,scanner,scanner,18,18,True,exact,3,"[[19, 20], [20, 21], [21, 22]]",False,False,True,True,19,22,sờ ken nữa
+MjYRzSZ-qkQ_1827270_1835560,MjYRzSZ-qkQ,0,scanner,scanner,scanner,13,13,True,exact,3,"[[19, 20], [20, 21], [21, 22]]",False,False,True,True,19,22,sờ ca nơ
+Mp1nrhPRH8Y_2776760_2783720,Mp1nrhPRH8Y,0,invite,invite,invite,22,22,True,exact,1,"[[23, 24]]",True,False,True,False,,,
+Mp1nrhPRH8Y_3333960_3342950,Mp1nrhPRH8Y,0,costly,costly,costly,27,27,True,exact,2,"[[31, 32], [32, 33]]",False,False,True,False,,,
+Mp1nrhPRH8Y_3473730_3482140,Mp1nrhPRH8Y,0,evaluate,evaluate,evaluate,4,4,True,exact,3,"[[3, 4], [4, 5], [5, 6]]",False,False,True,True,3,6,nghĩ đau ấy
+Mp1nrhPRH8Y_4050270_4057580,Mp1nrhPRH8Y,0,frontier,frontier,frontier,13,13,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,True,13,15,phần tia
+NFlZkQ02xlQ_3742500_3748030,NFlZkQ02xlQ,0,administrator,administrator,administrator,18,18,True,exact,5,"[[19, 20], [20, 21], [21, 22], [22, 23], [23, 24]]",False,False,True,False,,,
+NFlZkQ02xlQ_4519810_4527300,NFlZkQ02xlQ,0,administrator,administrator,administrator,14,14,True,exact,4,"[[14, 15], [15, 16], [16, 17], [17, 18]]",False,False,True,True,14,18,ép những tray tơ
+NFlZkQ02xlQ_4591820_4600710,NFlZkQ02xlQ,0,administrator,administrator,administrator,20,20,True,exact,3,"[[23, 24], [24, 25], [25, 26]]",False,False,True,False,,,
+NOG9SumOZ-w_1178410_1186020,NOG9SumOZ-w,0,limited,limited,limited,4,4,True,exact,1,"[[4, 5]]",True,False,True,True,4,5,limited
+NOG9SumOZ-w_1456560_1465550,NOG9SumOZ-w,0,giveaway,giveaway,giveaway,14,14,True,exact,1,"[[14, 15]]",True,False,True,True,14,15,givơway
+NOG9SumOZ-w_384740_392710,NOG9SumOZ-w,0,component,component,component,27,27,True,exact,3,"[[27, 28], [28, 29], [29, 30]]",False,False,True,True,27,30,qua mươi lần
+NVDAc7fjn1s_1170900_1179650,NVDAc7fjn1s,0,finalize,finalize,finalize,18,18,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,True,15,17,file lay
+NVDAc7fjn1s_236230_245240,NVDAc7fjn1s,0,draw,draw,draw,14,14,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,False,,,
+NVDAc7fjn1s_272710_281190,NVDAc7fjn1s,0,browser,Browser,browser,36,36,True,exact,2,"[[34, 35], [35, 36]]",False,False,True,False,,,
+NVDAc7fjn1s_453040_461370,NVDAc7fjn1s,0,rotation,rotation,rotation,28,28,True,exact,2,"[[29, 30], [30, 31]]",False,False,True,False,,,
+NVDAc7fjn1s_584190_593610,NVDAc7fjn1s,0,parent,parent,parent,24,24,True,exact,1,"[[23, 24]]",True,False,True,False,,,
+NYtuD0CMaFI_2091050_2100460,NYtuD0CMaFI,0,storm,Storm,storm,12,12,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,False,,,
+NYtuD0CMaFI_2203930_2210870,NYtuD0CMaFI,0,speed,speed,speed,5,5,True,exact,2,"[[7, 8], [8, 9]]",False,False,True,False,,,
+NYtuD0CMaFI_2203930_2210870,NYtuD0CMaFI,1,reality,reality,reality,8,8,True,exact,4,"[[11, 12], [12, 13], [13, 14], [14, 15]]",False,False,True,True,11,15,ri a li ti
+NYtuD0CMaFI_2750620_2759270,NYtuD0CMaFI,0,intuition,intuition,intuition,22,22,True,exact,3,"[[22, 23], [23, 24], [24, 25]]",False,False,True,True,22,25,in truy tình
+NYtuD0CMaFI_3553620_3563310,NYtuD0CMaFI,0,edge,edge,edge,24,24,True,exact,1,"[[23, 24]]",True,False,True,True,23,24,ét
+Ny4KTwjmi9Q_330_9150,Ny4KTwjmi9Q,0,still,Still,still,23,23,True,exact,3,"[[24, 25], [25, 25], [25, 26]]",False,True,True,False,,,
+Ny4KTwjmi9Q_40310_46630,Ny4KTwjmi9Q,0,still,Still,still,15,15,True,exact,2,"[[14, 15], [15, 15]]",False,True,True,False,,,
+Ny4KTwjmi9Q_52150_62910,Ny4KTwjmi9Q,0,still,Still,still,37,37,True,exact,1,"[[37, 38]]",True,False,True,False,,,
+Ny4KTwjmi9Q_89370_96740,Ny4KTwjmi9Q,0,still,"Still,",still,10,10,True,exact,1,"[[10, 11]]",True,False,True,False,,,
+OAIjUti2xN4_1170440_1178340,OAIjUti2xN4,0,blocker,blocker,blocker,24,24,True,exact,3,"[[29, 30], [30, 31], [31, 32]]",False,False,True,False,,,
+OAIjUti2xN4_1231120_1240080,OAIjUti2xN4,1,between,between,between,23,23,True,exact,13,"[[21, 22], [22, 23], [23, 24], [24, 25], [25, 26], [26, 27], [27, 28], [28, 29], [29, 30], [30, 31], [31, 32], [32, 33], [33, 34]]",False,False,True,False,,,
+OAIjUti2xN4_2068640_2076270,OAIjUti2xN4,0,proactive,proactive,proactive,13,13,True,exact,3,"[[14, 15], [15, 16], [16, 17]]",False,False,True,False,,,
+OAIjUti2xN4_261340_274380,OAIjUti2xN4,1,effective,Effective,effective,30,30,True,exact,7,"[[28, 29], [29, 30], [30, 31], [31, 32], [32, 33], [33, 34], [34, 35]]",False,False,True,False,,,
+OAIjUti2xN4_3177090_3185190,OAIjUti2xN4,0,enough,enough,enough,8,8,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,False,,,
+ONOgvyZaWks_115290_121840,ONOgvyZaWks,0,prestige,Prestige,prestige,3,3,True,exact,2,"[[3, 4], [4, 5]]",False,False,True,True,3,5,predator á
+ONOgvyZaWks_210940_219590,ONOgvyZaWks,0,prestige,Prestige.,prestige,34,34,True,exact,2,"[[33, 34], [34, 35]]",False,False,True,False,,,
+ONOgvyZaWks_51240_58520,ONOgvyZaWks,0,prestige,Prestige,prestige,18,18,True,exact,2,"[[18, 19], [19, 20]]",False,False,True,False,,,
+ONOgvyZaWks_87130_93590,ONOgvyZaWks,0,prestige,Prestige,prestige,8,8,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,False,,,
+ONOgvyZaWks_93590_101210,ONOgvyZaWks,0,prestige,Prestige,prestige,18,18,True,exact,2,"[[20, 21], [21, 22]]",False,False,True,True,20,22,remix tệ
+OYi0im0r0pI_1353710_1360250,OYi0im0r0pI,0,sustainable,sustainable,sustainable,18,18,True,exact,3,"[[18, 19], [19, 20], [20, 21]]",False,False,True,True,18,21,sạch sàng bồ
+OYi0im0r0pI_1478390_1486620,OYi0im0r0pI,0,pioneering,pioneering,pioneering,14,14,True,exact,1,"[[14, 15]]",True,False,True,True,14,15,tionery
+OYi0im0r0pI_1627380_1636850,OYi0im0r0pI,0,shortcut,shortcut,shortcut,21,21,True,exact,2,"[[21, 22], [22, 23]]",False,False,True,True,21,23,short cất
+OYi0im0r0pI_1636910_1644740,OYi0im0r0pI,0,comfortable,comfortable,comfortable,21,21,True,exact,1,"[[20, 21]]",True,False,True,True,19,22,not comfortable bồ
+OYi0im0r0pI_306110_315800,OYi0im0r0pI,0,beautiful,Beautiful,beautiful,16,16,True,exact,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+Ocec0ByUcD8_1355480_1363610,Ocec0ByUcD8,0,difficult,difficult,difficult,34,34,True,exact,5,"[[31, 32], [32, 32], [32, 33], [33, 33], [33, 34]]",False,True,True,False,,,
+Ocec0ByUcD8_1440590_1446120,Ocec0ByUcD8,0,remember,remember,remember,7,7,True,exact,1,"[[7, 8]]",True,False,True,True,7,8,remember
+Ocec0ByUcD8_1496070_1505390,Ocec0ByUcD8,0,post-production,post production,post-production,8,8,False,canonical,5,"[[8, 9], [9, 10], [10, 11], [11, 12], [12, 13]]",False,False,True,True,8,13,pốt pờ rô đắc sừn
+Ocec0ByUcD8_753080_762160,Ocec0ByUcD8,0,pre-production,pre-production,pre-production,31,31,True,exact,1,"[[28, 29]]",True,False,True,True,28,29,reproduction
+OivhW1ZjoxQ_120560_129790,OivhW1ZjoxQ,0,pvs,PVS,pvs,16,16,True,exact,1,"[[15, 16]]",True,False,True,True,15,16,brad
+OivhW1ZjoxQ_262570_271120,OivhW1ZjoxQ,0,field,Field,field,5,5,True,exact,2,"[[5, 5], [5, 6]]",False,True,True,False,,,
+OivhW1ZjoxQ_328040_338100,OivhW1ZjoxQ,0,pvd,PVD,pvd,26,26,True,exact,1,"[[26, 27]]",True,False,True,True,26,27,bpd
+OivhW1ZjoxQ_346930_355550,OivhW1ZjoxQ,0,pvd,PVD,pvd,5,5,True,exact,1,"[[5, 6]]",True,False,True,False,,,
+OivhW1ZjoxQ_91190_99720,OivhW1ZjoxQ,0,pvs,PVS,pvs,41,41,True,exact,1,"[[41, 42]]",True,False,True,True,41,42,bvs
+OtAq7RcqAvI_3416770_3425480,OtAq7RcqAvI,0,deliverable,deliverable,deliverable,4,4,True,exact,6,"[[5, 6], [6, 7], [7, 8], [8, 9], [9, 10], [10, 11]]",False,False,True,True,5,11,ờ đi li vơ đi pô
+PbAvyeWlXoI_351150_360000,PbAvyeWlXoI,0,extension,extension,extension,2,2,True,exact,2,"[[2, 3], [3, 4]]",False,False,True,True,2,4,tên trần
+PbAvyeWlXoI_474350_483640,PbAvyeWlXoI,0,ask,ask,ask,12,12,True,exact,2,"[[11, 11], [11, 12]]",False,True,True,False,,,
+PbAvyeWlXoI_474350_483640,PbAvyeWlXoI,1,anything,anything,anything,14,14,True,exact,2,"[[12, 13], [13, 13]]",False,True,True,False,,,
+PbAvyeWlXoI_631250_639500,PbAvyeWlXoI,0,claim,claim,claim,15,15,True,exact,1,"[[15, 16]]",True,False,True,True,15,16,klam
+PbAvyeWlXoI_92100_100430,PbAvyeWlXoI,0,scam,scam,scam,28,28,True,exact,2,"[[29, 30], [30, 31]]",False,False,True,True,29,31,sờ cam
+Phihwwp9D1M_101550_109480,Phihwwp9D1M,0,acs,ACS,acs,10,10,True,exact,1,"[[10, 11]]",True,False,True,True,10,11,st
+Phihwwp9D1M_10370_19260,Phihwwp9D1M,0,acs,ACS,acs,3,3,True,exact,1,"[[3, 4]]",True,False,True,False,,,
+Phihwwp9D1M_145550_154120,Phihwwp9D1M,0,acs,ACS,acs,5,5,True,exact,1,"[[5, 6]]",True,False,True,True,5,6,asian
+Phihwwp9D1M_46340_53870,Phihwwp9D1M,0,acs,ACS,acs,15,15,True,exact,1,"[[14, 15]]",True,False,True,True,14,15,acn
+Phihwwp9D1M_65750_74840,Phihwwp9D1M,0,acs,ACS,acs,4,4,True,exact,2,"[[4, 4], [4, 5]]",False,True,True,False,,,
+PrLvfzJgKng_1009120_1018790,PrLvfzJgKng,0,overnight,overnight,overnight,37,37,True,exact,4,"[[36, 37], [37, 38], [38, 39], [39, 40]]",False,False,True,False,,,
+PrLvfzJgKng_1009120_1018790,PrLvfzJgKng,1,hours,hours,hours,39,39,True,exact,4,"[[38, 39], [39, 40], [40, 41], [41, 42]]",False,False,True,False,,,
+PrLvfzJgKng_1751350_1760160,PrLvfzJgKng,0,virtual,Virtual,virtual,14,14,True,exact,3,"[[14, 15], [15, 16], [16, 17]]",False,False,True,False,,,
+PrLvfzJgKng_1995170_2004370,PrLvfzJgKng,0,sustain,sustain,sustain,26,26,True,exact,2,"[[30, 31], [31, 32]]",False,False,True,True,30,32,sơ sang
+PrLvfzJgKng_726880_737410,PrLvfzJgKng,0,engage,engage,engage,13,13,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,True,13,15,in gaza
+PyR7Z8fQ700_1384370_1392860,PyR7Z8fQ700,0,vinpearl,Vinpearl,vinpearl,18,18,True,exact,2,"[[18, 19], [19, 20]]",False,False,True,True,18,20,vinh bơ
+PyR7Z8fQ700_1409440_1419370,PyR7Z8fQ700,0,vinpearl,Vinpearl,vinpearl,24,24,True,exact,2,"[[25, 26], [26, 27]]",False,False,True,True,25,27,vinh bơ
+PySrcr0OrTo_1380660_1389470,PySrcr0OrTo,0,briefing,briefing,briefing,21,21,True,exact,3,"[[20, 21], [21, 21], [21, 22]]",False,True,True,False,,,
+PySrcr0OrTo_1528980_1539360,PySrcr0OrTo,0,top-of-mind,top of mind,top of mind,19,21,True,exact,2,"[[20, 22], [20, 23]]",False,False,True,False,,,
+PySrcr0OrTo_1614670_1623260,PySrcr0OrTo,0,top-of-mind,top of mind,top of mind,37,39,True,exact,2,"[[35, 38], [36, 38]]",False,False,True,False,,,
+PySrcr0OrTo_2600810_2608400,PySrcr0OrTo,0,briefing,briefing,briefing,11,11,True,exact,2,"[[11, 12], [12, 13]]",False,False,True,False,,,
+PySrcr0OrTo_35560_45030,PySrcr0OrTo,0,briefing,briefing,briefing,23,23,True,exact,2,"[[25, 26], [26, 27]]",False,False,True,False,,,
+Q_-QJpCmZFs_1849240_1860670,Q_-QJpCmZFs,0,animation,animation,animation,36,36,True,exact,2,"[[36, 37], [37, 38]]",False,False,True,True,36,38,anime song
+Q_-QJpCmZFs_196850_204230,Q_-QJpCmZFs,0,graphic,graphic,graphic,1,1,True,exact,2,"[[1, 2], [2, 3]]",False,False,True,True,1,3,qua fix
+Q_-QJpCmZFs_2767760_2775370,Q_-QJpCmZFs,0,double-click,Double click,double click,22,23,True,exact,1,"[[23, 25]]",True,False,True,True,23,25,đớp click
+Q_-QJpCmZFs_3324520_3332410,Q_-QJpCmZFs,0,export,export,export,26,26,True,exact,1,"[[26, 27]]",True,False,True,False,,,
+Q_-QJpCmZFs_5390_13010,Q_-QJpCmZFs,0,vfx,VFX,vfx,2,2,True,exact,1,"[[1, 2]]",True,False,True,False,,,
+QunLoz7RiQ0_1793350_1799860,QunLoz7RiQ0,0,clv,clv,clv,7,7,True,exact,1,"[[7, 8]]",True,False,True,True,7,9,clv và
+QunLoz7RiQ0_2754280_2763690,QunLoz7RiQ0,0,clv,clv,clv,23,23,True,exact,4,"[[24, 25], [25, 26], [26, 27], [27, 28]]",False,False,True,False,,,
+QunLoz7RiQ0_3261250_3269640,QunLoz7RiQ0,0,clv,clv,clv,18,18,True,exact,3,"[[17, 18], [18, 19], [19, 20]]",False,False,True,True,17,20,xi eo vi
+QunLoz7RiQ0_981680_990410,QunLoz7RiQ0,0,clv,clv,clv,9,9,True,exact,1,"[[7, 8]]",True,False,True,True,7,8,clv
+R4YOXQH32-A_114110_122460,R4YOXQH32-A,0,optimization,optimization,optimization,16,16,True,exact,7,"[[16, 17], [17, 18], [18, 19], [19, 20], [20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+R4YOXQH32-A_348880_357710,R4YOXQH32-A,0,url,URL,url,26,26,True,exact,2,"[[26, 27], [27, 28]]",False,False,True,False,,,
+R4YOXQH32-A_381590_389780,R4YOXQH32-A,0,url,URL,url,7,7,True,exact,1,"[[7, 8]]",True,False,True,True,7,8,ukraine
+R4YOXQH32-A_41730_51410,R4YOXQH32-A,0,external,external,external,22,22,True,exact,5,"[[23, 24], [24, 25], [25, 26], [26, 27], [27, 28]]",False,False,True,False,,,
+R4YOXQH32-A_630050_637540,R4YOXQH32-A,0,external,external,external,7,7,True,exact,4,"[[7, 8], [8, 8], [8, 9], [9, 9]]",False,True,True,False,,,
+RR8Fo8wtAtU_214060_222270,RR8Fo8wtAtU,0,wti,wti,wti,8,8,True,exact,2,"[[7, 8], [8, 9]]",False,False,True,True,7,9,w tri
+RR8Fo8wtAtU_268560_275230,RR8Fo8wtAtU,0,wti,wti,wti,1,1,True,exact,4,"[[1, 2], [2, 3], [3, 4], [4, 5]]",False,False,True,True,1,5,đắp liu tới y
+RR8Fo8wtAtU_65980_73970,RR8Fo8wtAtU,0,wti,wti,wti,9,9,True,exact,3,"[[9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+RhMhbas5qXQ_1133760_1143410,RhMhbas5qXQ,0,creating,creating,creating,8,8,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,False,,,
+RhMhbas5qXQ_346340_355040,RhMhbas5qXQ,0,nursing,nursing,nursing,24,24,True,exact,2,"[[27, 28], [28, 29]]",False,False,True,True,27,29,nớt xinh
+RhMhbas5qXQ_3756220_3763960,RhMhbas5qXQ,0,booming,booming,booming,33,33,True,exact,2,"[[33, 34], [34, 35]]",False,False,True,True,33,35,bưu minh
+RhMhbas5qXQ_433930_440810,RhMhbas5qXQ,0,booming,booming,booming,15,15,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,True,15,17,bông minh
+RhMhbas5qXQ_622680_629680,RhMhbas5qXQ,0,pathway,pathway,pathway,18,18,True,exact,2,"[[17, 18], [18, 19]]",False,False,True,True,17,19,thạt guây
+RiPLeXEwIXE_2129620_2139030,RiPLeXEwIXE,0,one-shot,One shot,one shot,39,40,True,exact,1,"[[37, 39]]",True,False,True,False,,,
+RiPLeXEwIXE_2129620_2139030,RiPLeXEwIXE,1,prompting,prompting,prompting,43,43,True,exact,2,"[[41, 42], [42, 43]]",False,False,True,False,,,
+RiPLeXEwIXE_2206210_2212660,RiPLeXEwIXE,0,one-shot,One shot,one-shot,2,2,False,canonical,2,"[[2, 3], [3, 4]]",False,False,True,True,2,4,oan short
+RiPLeXEwIXE_2378560_2386780,RiPLeXEwIXE,0,based,based,based,24,24,True,exact,1,"[[23, 24]]",True,False,True,True,23,24,bass
+RiPLeXEwIXE_333600_342250,RiPLeXEwIXE,0,processing,processing,processing,26,26,True,exact,2,"[[24, 25], [25, 25]]",False,True,True,False,,,
+RiPLeXEwIXE_67900_75910,RiPLeXEwIXE,0,prompting,prompting,prompting,17,17,True,exact,1,"[[17, 18]]",True,False,True,True,17,18,protein
+T-kCkLV56u4_1173590_1182200,T-kCkLV56u4,0,invite,invite,invite,12,12,True,exact,2,"[[14, 15], [15, 16]]",False,False,True,True,14,16,định vai
+T-kCkLV56u4_1257180_1265440,T-kCkLV56u4,0,nt,NT,nt,18,18,True,exact,3,"[[20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+T-kCkLV56u4_221740_230370,T-kCkLV56u4,0,pte,PTE,pte,33,33,True,exact,3,"[[36, 37], [37, 38], [38, 39]]",False,False,True,True,36,39,pi ti i
+T-kCkLV56u4_748260_757570,T-kCkLV56u4,0,occupation,occupation,occupation,14,14,True,exact,4,"[[17, 18], [18, 19], [19, 20], [20, 21]]",False,False,True,True,17,21,ấc cu bây sần
+T-kCkLV56u4_875590_885140,T-kCkLV56u4,0,landscape,landscape,landscape,7,7,True,exact,6,"[[7, 8], [8, 9], [9, 10], [10, 11], [11, 12], [12, 13]]",False,False,True,False,,,
+TMRP3nAhajc_1156600_1164410,TMRP3nAhajc,0,opening,opening,opening,16,16,True,exact,4,"[[20, 21], [21, 22], [22, 23], [23, 24]]",False,False,True,True,20,24,ở âu vân ninh
+TMRP3nAhajc_2046580_2056410,TMRP3nAhajc,0,on-the-job,on-the-job,on-the-job,6,6,True,exact,4,"[[7, 8], [8, 9], [9, 10], [10, 11]]",False,False,True,False,,,
+TOUcfGj7BQA_1366570_1375300,TOUcfGj7BQA,0,flexing,flexing,flexing,10,10,True,exact,5,"[[7, 7], [7, 8], [8, 8], [8, 9], [9, 9]]",False,True,True,False,,,
+TOUcfGj7BQA_1784030_1792540,TOUcfGj7BQA,1,overlap,overlap,overlap,16,16,True,exact,4,"[[19, 20], [20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+TOUcfGj7BQA_6297320_6306790,TOUcfGj7BQA,0,storyboard,storyboard,storyboard,29,29,True,exact,2,"[[26, 27], [27, 28]]",False,False,True,True,26,28,story bo
+TVppyHV1BL4_35820_43490,TVppyHV1BL4,0,payroll,payroll,payroll,20,20,True,exact,1,"[[20, 21]]",True,False,True,True,20,21,bayern
+TVppyHV1BL4_717870_726780,TVppyHV1BL4,0,promoted,promoted,promoted,19,19,True,exact,5,"[[18, 19], [19, 20], [20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+UJ_AOlM3cr0_7116090_7122900,UJ_AOlM3cr0,0,branch,branch,branch,5,5,True,exact,2,"[[5, 6], [6, 7]]",False,False,True,False,,,
+UL6E4iIGb3o_248480_257310,UL6E4iIGb3o,0,weight,weight,weight,17,17,True,exact,2,"[[17, 18], [18, 19]]",False,False,True,False,,,
+UL6E4iIGb3o_6280_17960,UL6E4iIGb3o,0,weight,Weight.,weight,20,20,True,exact,3,"[[20, 21], [21, 21], [21, 22]]",False,True,True,False,,,
+UbByvM64-1Q_1072140_1080370,UbByvM64-1Q,0,peptide,peptide,peptide,31,31,True,exact,2,"[[31, 32], [32, 33]]",False,False,True,True,31,33,pep trai
+UbByvM64-1Q_372760_381510,UbByvM64-1Q,0,clinic,clinic,clinic,11,11,True,exact,1,"[[11, 12]]",True,False,True,False,,,
+UbByvM64-1Q_405330_414930,UbByvM64-1Q,0,clinic,clinic,clinic,22,22,True,exact,3,"[[23, 24], [24, 25], [25, 26]]",False,False,True,True,23,26,cờ lí thích
+UbByvM64-1Q_565520_574630,UbByvM64-1Q,0,clinic,Clinic,clinic,38,38,True,exact,2,"[[39, 39], [39, 40]]",False,True,True,False,,,
+VbeGYpdeQ6I_2082090_2090980,VbeGYpdeQ6I,0,child,child,child,8,8,True,exact,3,"[[8, 9], [9, 10], [10, 11]]",False,False,True,True,8,11,chai o khe
+VbeGYpdeQ6I_2325040_2336100,VbeGYpdeQ6I,0,queensland,Queensland,queensland,18,18,True,exact,1,"[[16, 17]]",True,False,True,True,16,17,vincent
+VbeGYpdeQ6I_2731250_2740440,VbeGYpdeQ6I,0,queensland,Queensland,queensland,13,13,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,True,13,15,khuynh sơn
+WJw7c4mSpl8_215210_223590,WJw7c4mSpl8,0,deposit,deposit,deposit,31,31,True,exact,2,"[[27, 28], [28, 29]]",False,False,True,False,,,
+WJw7c4mSpl8_2981990_2989370,WJw7c4mSpl8,0,tax,tax,tax,1,1,True,exact,1,"[[1, 2]]",True,False,True,False,,,
+WJw7c4mSpl8_3392290_3398110,WJw7c4mSpl8,0,permanent,permanent,permanent,2,2,True,exact,2,"[[2, 3], [3, 4]]",False,False,True,False,,,
+WJw7c4mSpl8_650920_657550,WJw7c4mSpl8,0,protect,protect,protect,9,9,True,exact,2,"[[9, 9], [9, 10]]",False,True,True,False,,,
+WJw7c4mSpl8_774470_780700,WJw7c4mSpl8,0,workspace,workspace,workspace,3,3,True,exact,3,"[[3, 4], [4, 5], [5, 6]]",False,False,True,False,,,
+WO5Z7xdlryI_1020140_1028250,WO5Z7xdlryI,0,requirement,requirement,requirement,21,21,True,exact,3,"[[22, 23], [23, 24], [24, 25]]",False,False,True,True,22,25,đi quanh mình
+WO5Z7xdlryI_1038870_1047260,WO5Z7xdlryI,0,maintain,maintain,maintain,18,18,True,exact,2,"[[19, 20], [20, 21]]",False,False,True,True,19,21,mang tên
+WO5Z7xdlryI_15400_23730,WO5Z7xdlryI,0,rank,rank,rank,24,24,True,exact,1,"[[24, 25]]",True,False,True,True,24,25,ranh
+WO5Z7xdlryI_1562330_1571080,WO5Z7xdlryI,0,analysis,analysis,analysis,10,10,True,exact,3,"[[8, 9], [9, 10], [10, 11]]",False,False,True,False,,,
+WO5Z7xdlryI_2008550_2016100,WO5Z7xdlryI,0,history,history,history,1,1,True,exact,1,"[[1, 2]]",True,False,True,False,,,
+Whn_oxMvCZI_1452680_1461490,Whn_oxMvCZI,0,guidance,guidance,guidance,19,19,True,exact,2,"[[18, 19], [19, 20]]",False,False,True,True,18,20,cai đừn
+Whn_oxMvCZI_1462950_1473240,Whn_oxMvCZI,0,guidance,guidance,guidance,26,26,True,exact,1,"[[24, 25]]",True,False,True,True,24,25,status
+Whn_oxMvCZI_1721730_1727830,Whn_oxMvCZI,0,add-on,add on,add on,14,15,True,exact,2,"[[15, 18], [16, 18]]",False,False,True,False,,,
+Whn_oxMvCZI_2472740_2482350,Whn_oxMvCZI,0,overlap,overlap,overlap,26,26,True,exact,3,"[[25, 26], [26, 27], [27, 28]]",False,False,True,False,,,
+Whn_oxMvCZI_2829260_2837630,Whn_oxMvCZI,0,guest,guest,guest,5,5,True,exact,9,"[[5, 6], [6, 7], [7, 8], [8, 9], [9, 10], [10, 11], [11, 12], [12, 13], [13, 14]]",False,False,True,False,,,
+X9dWwYkNIIs_170830_179030,X9dWwYkNIIs,0,dance,dance,dance,11,11,True,exact,3,"[[10, 11], [11, 12], [12, 13]]",False,False,True,False,,,
+X9dWwYkNIIs_22920_31480,X9dWwYkNIIs,0,advertising,Advertising,advertising,15,15,True,exact,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+X9dWwYkNIIs_371500_380570,X9dWwYkNIIs,0,hierarchy,hierarchy,hierarchy,35,35,True,exact,1,"[[33, 34]]",True,False,True,True,33,34,hibaki
+X9dWwYkNIIs_392250_401510,X9dWwYkNIIs,0,hierarchy,hierarchy,hierarchy,20,20,True,exact,1,"[[20, 21]]",True,False,True,True,20,21,hybrid
+X9dWwYkNIIs_45960_53960,X9dWwYkNIIs,0,former,former,former,6,6,True,exact,2,"[[6, 7], [7, 8]]",False,False,True,False,,,
+XYVJKnZc0SY_234000_240850,XYVJKnZc0SY,0,browser,Browser,browser,19,19,True,exact,1,"[[20, 21]]",True,False,True,True,20,21,broser
+Ym1HEUlVUXo_1990440_1998370,Ym1HEUlVUXo,0,supplement,supplement,supplement,20,20,True,exact,2,"[[20, 21], [21, 22]]",False,False,True,True,20,22,sexy màn
+Ym1HEUlVUXo_367350_374940,Ym1HEUlVUXo,0,majority,majority,majority,7,7,True,exact,2,"[[7, 7], [7, 8]]",False,True,True,False,,,
+Ym1HEUlVUXo_3707580_3715810,Ym1HEUlVUXo,0,explorer,Explorer,explorer,30,30,True,exact,3,"[[31, 32], [32, 33], [33, 34]]",False,False,True,True,31,34,ếch pơ vơ
+Ym1HEUlVUXo_4670010_4676800,Ym1HEUlVUXo,0,dominant,dominant,dominant,12,12,True,exact,1,"[[11, 12]]",True,False,True,False,,,
+ZMIB0TU5-DU_1300840_1309830,ZMIB0TU5-DU,0,sometime,sometime,sometime,24,24,True,exact,2,"[[24, 25], [25, 26]]",False,False,True,False,,,
+ZMIB0TU5-DU_1643350_1651960,ZMIB0TU5-DU,0,selection,Selection,selection,9,9,True,exact,3,"[[10, 11], [11, 12], [12, 13]]",False,False,True,True,10,13,sir a singh
+ZMIB0TU5-DU_1883230_1891570,ZMIB0TU5-DU,0,editing,editing,editing,15,15,True,exact,2,"[[17, 18], [18, 19]]",False,False,True,False,,,
+ZMIB0TU5-DU_563530_572530,ZMIB0TU5-DU,0,beginner,beginner,beginner,3,3,True,exact,2,"[[3, 4], [4, 5]]",False,False,True,False,,,
+ZMIB0TU5-DU_563530_572530,ZMIB0TU5-DU,1,intermediate,intermediate,intermediate,17,17,True,exact,5,"[[18, 19], [19, 20], [20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+ZmLDsfXBthg_2808130_2817280,ZmLDsfXBthg,0,listen,listen,listen,6,6,True,exact,2,"[[7, 8], [8, 9]]",False,False,True,False,,,
+ZmLDsfXBthg_2832960_2843820,ZmLDsfXBthg,0,listen,listen,listen,18,18,True,exact,2,"[[17, 18], [18, 19]]",False,False,True,False,,,
+ZmLDsfXBthg_2960980_2967390,ZmLDsfXBthg,0,preset,preset,preset,12,12,True,exact,1,"[[15, 16]]",True,False,True,False,,,
+ZmLDsfXBthg_683660_692390,ZmLDsfXBthg,0,ipod,iPod,ipod,17,17,True,exact,1,"[[16, 17]]",True,False,True,True,16,17,ipod
+_dtNGFxRSss_1156070_1164080,_dtNGFxRSss,0,alumni,alumni,alumni,19,19,True,exact,2,"[[19, 20], [20, 21]]",False,False,True,False,,,
+_dtNGFxRSss_1260490_1266400,_dtNGFxRSss,0,practical,practical,practical,13,13,True,exact,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+_dtNGFxRSss_1456850_1465340,_dtNGFxRSss,0,toefl,TOEFL,toefl,3,3,True,exact,2,"[[3, 4], [4, 5]]",False,False,True,True,3,5,tốp phone
+_dtNGFxRSss_1642930_1649620,_dtNGFxRSss,0,eye,Eyes,eyes,2,2,True,exact,2,"[[2, 3], [3, 4]]",False,False,True,False,,,
+a7EuyKX90AE_313570_321350,a7EuyKX90AE,0,sacrifice,sacrifice,sacrifice,16,16,True,exact,3,"[[16, 17], [17, 18], [18, 19]]",False,False,True,True,16,19,sắc rơi phai
+a7EuyKX90AE_353900_361670,a7EuyKX90AE,0,starting,starting,starting,20,20,True,exact,2,"[[20, 21], [21, 22]]",False,False,True,False,,,
+a7EuyKX90AE_625800_635320,a7EuyKX90AE,1,personalization,personalization,personalization,18,18,True,exact,8,"[[22, 23], [23, 24], [24, 25], [25, 26], [26, 27], [27, 28], [28, 29], [29, 30]]",False,False,True,False,,,
+a7EuyKX90AE_830570_836950,a7EuyKX90AE,0,stick,Stick,stick,16,16,True,exact,1,"[[16, 17]]",True,False,True,False,,,
+a7EuyKX90AE_843480_854950,a7EuyKX90AE,0,tactic,tactic,tactic,36,36,True,exact,2,"[[40, 41], [41, 42]]",False,False,True,True,40,42,tắc tích
+aL_fQGxi9Vw_1379730_1387680,aL_fQGxi9Vw,0,certify,certify,certify,10,10,True,exact,3,"[[11, 12], [12, 13], [13, 14]]",False,False,True,True,11,14,sơ tê pha
+aL_fQGxi9Vw_1446240_1457370,aL_fQGxi9Vw,0,repeatable,repeatable,repeatable,25,25,True,exact,5,"[[25, 26], [26, 27], [27, 28], [28, 29], [29, 30]]",False,False,True,False,,,
+aL_fQGxi9Vw_2345870_2354140,aL_fQGxi9Vw,0,continuous,continuous,continuous,12,12,True,exact,6,"[[13, 14], [14, 15], [15, 16], [16, 17], [17, 18], [18, 19]]",False,False,True,False,,,
+aL_fQGxi9Vw_2345870_2354140,aL_fQGxi9Vw,1,improvement,improvement,improvement,13,13,True,exact,6,"[[14, 15], [15, 16], [16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+aL_fQGxi9Vw_858890_867900,aL_fQGxi9Vw,0,frontline,Frontline,frontline,13,13,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,False,,,
+aL_fQGxi9Vw_992860_1001910,aL_fQGxi9Vw,0,workload,workload,workload,28,28,True,exact,5,"[[30, 31], [31, 32], [32, 33], [33, 34], [34, 35]]",False,False,True,False,,,
+aPXaN4uBL2k_1025020_1033560,aPXaN4uBL2k,0,artificial,artificial,artificial,23,23,True,exact,5,"[[25, 26], [26, 27], [27, 28], [28, 29], [29, 30]]",False,False,True,False,,,
+aPXaN4uBL2k_3874750_3881450,aPXaN4uBL2k,0,adopt,adopt,adopt,11,11,True,exact,1,"[[15, 16]]",True,False,True,False,,,
+aPXaN4uBL2k_4837220_4846490,aPXaN4uBL2k,0,fast-track,fast track,fast track,37,38,True,exact,2,"[[36, 37], [36, 38]]",False,False,True,False,,,
+aPXaN4uBL2k_5178600_5187990,aPXaN4uBL2k,0,safe,safe,safe,22,22,True,exact,1,"[[19, 20]]",True,False,True,False,,,
+aXVYnXGqyXc_3245450_3253010,aXVYnXGqyXc,0,ingredient,ingredient,ingredient,9,9,True,exact,1,"[[8, 9]]",True,False,True,True,8,9,inguyên
+aXVYnXGqyXc_921100_929350,aXVYnXGqyXc,0,ingredient,ingredient,ingredient,2,2,True,exact,3,"[[3, 4], [4, 5], [5, 6]]",False,False,True,False,,,
+aXVYnXGqyXc_934170_941860,aXVYnXGqyXc,0,ingredient,ingredient,ingredient,9,9,True,exact,3,"[[10, 11], [11, 12], [12, 13]]",False,False,True,True,10,13,in quy điên
+aXVYnXGqyXc_976220_985110,aXVYnXGqyXc,0,ingredient,ingredient,ingredient,21,21,True,exact,4,"[[21, 22], [22, 23], [23, 24], [24, 25]]",False,False,True,True,21,25,in in quy điện
+acuiiw9KuQ0_153270_162240,acuiiw9KuQ0,0,conduct,conduct,conduct,12,12,True,exact,3,"[[7, 7], [7, 8], [8, 8]]",False,True,True,False,,,
+acuiiw9KuQ0_268340_277750,acuiiw9KuQ0,0,screening,screening,screening,26,26,True,exact,2,"[[27, 28], [28, 29]]",False,False,True,True,27,29,truyền lên
+acuiiw9KuQ0_40650_49320,acuiiw9KuQ0,0,revision,revision,revision,13,13,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,True,13,15,riêng sinh
+acuiiw9KuQ0_640380_651490,acuiiw9KuQ0,0,reasonable,reasonable,reasonable,31,31,True,exact,2,"[[29, 30], [30, 31]]",False,False,True,False,,,
+asPXfCkSpFQ_3540010_3548080,asPXfCkSpFQ,0,treat,treat,treat,16,16,True,exact,1,"[[15, 16]]",True,False,True,True,15,16,tweet
+asPXfCkSpFQ_3960170_3966940,asPXfCkSpFQ,0,differentiation,differentiation,differentiation,9,9,True,exact,7,"[[9, 10], [10, 11], [11, 12], [12, 13], [13, 14], [14, 15], [15, 16]]",False,False,True,True,9,16,đi phờ điu phần xi ây trần
+asPXfCkSpFQ_4173340_4183710,asPXfCkSpFQ,0,tricky,tricky,tricky,27,27,True,exact,3,"[[9, 10], [10, 11], [11, 11]]",False,True,True,False,,,
+asPXfCkSpFQ_5532110_5542300,asPXfCkSpFQ,0,rush,Rush,rush,9,9,True,exact,1,"[[9, 10]]",True,False,True,True,9,10,rớt
+avBp6AMyHl4_2143140_2150750,avBp6AMyHl4,0,privacy,privacy,privacy,14,14,True,exact,6,"[[14, 15], [15, 16], [16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+avBp6AMyHl4_3730860_3738750,avBp6AMyHl4,0,recording,recording,recording,29,29,True,exact,3,"[[30, 31], [31, 32], [32, 33]]",False,False,True,True,30,33,với cót đinh
+avBp6AMyHl4_4058460_4069490,avBp6AMyHl4,0,inventor,inventor,inventor,20,20,True,exact,3,"[[21, 22], [22, 23], [23, 24]]",False,False,True,True,21,24,in van tờ
+avBp6AMyHl4_6966950_6973890,avBp6AMyHl4,0,lady,lady,lady,15,15,True,exact,3,"[[16, 17], [17, 18], [18, 19]]",False,False,True,False,,,
+avBp6AMyHl4_8475630_8486050,avBp6AMyHl4,0,agentic,agentic,agentic,14,14,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,True,15,17,asian tic
+bKadxkJJg4U_1985350_1995200,bKadxkJJg4U,0,visibility,visibility,visibility,9,9,True,exact,6,"[[9, 10], [10, 11], [11, 12], [12, 13], [13, 14], [14, 15]]",False,False,True,False,,,
+bKadxkJJg4U_452940_461760,bKadxkJJg4U,0,metadata,metadata,metadata,13,13,True,exact,4,"[[22, 23], [23, 24], [24, 25], [25, 26]]",False,False,True,True,22,26,mi ta đa ta
+c-pG8YrQIuU_1810310_1818070,c-pG8YrQIuU,0,idc,IDC,idc,17,17,True,exact,1,"[[17, 18]]",True,False,True,True,17,18,idc
+c-pG8YrQIuU_2117280_2125010,c-pG8YrQIuU,0,msb,MSB,msb,11,11,True,exact,3,"[[11, 12], [12, 13], [13, 14]]",False,False,True,False,,,
+c-pG8YrQIuU_4588140_4598320,c-pG8YrQIuU,0,kdh,KDH,kdh,15,15,True,exact,4,"[[15, 16], [16, 17], [17, 18], [18, 19]]",False,False,True,False,,,
+c-pG8YrQIuU_477820_486550,c-pG8YrQIuU,0,dgc,DGC,dgc,35,35,True,exact,1,"[[34, 35]]",True,False,True,True,34,35,dgc
+c-pG8YrQIuU_799150_805800,c-pG8YrQIuU,0,dgc,DGC,dgc,13,13,True,exact,1,"[[12, 13]]",True,False,True,True,12,13,dgc
+cEc7rs913BA_2913040_2920590,cEc7rs913BA,0,attract,attract,attract,27,27,True,exact,1,"[[25, 26]]",True,False,True,True,25,26,tránh
+cEc7rs913BA_5452140_5459010,cEc7rs913BA,0,childhood,childhood,childhood,10,10,True,exact,3,"[[14, 15], [15, 16], [16, 17]]",False,False,True,False,,,
+cEc7rs913BA_5679660_5688890,cEc7rs913BA,0,recruitment,recruitment,recruitment,25,25,True,exact,3,"[[21, 22], [22, 23], [23, 24]]",False,False,True,True,21,24,rích rút mần
+cEc7rs913BA_6266890_6274690,cEc7rs913BA,0,anz,ANZ,anz,21,21,True,exact,1,"[[19, 20]]",True,False,True,False,,,
+cEc7rs913BA_7316950_7325310,cEc7rs913BA,0,dependent,dependent,dependent,13,13,True,exact,1,"[[13, 14]]",True,False,True,True,13,14,dependon
+cFAB1j6-_zE_2815660_2825090,cFAB1j6-_zE,0,instinct,instinct,instinct,22,22,True,exact,4,"[[21, 22], [22, 23], [23, 24], [24, 25]]",False,False,True,False,,,
+cFAB1j6-_zE_3503810_3512810,cFAB1j6-_zE,0,hint,hint,hint,9,9,True,exact,1,"[[9, 10]]",True,False,True,True,9,10,hiên
+cFAB1j6-_zE_3883250_3891740,cFAB1j6-_zE,0,forever,forever,forever,7,7,True,exact,4,"[[8, 9], [9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+cFAB1j6-_zE_620410_631360,cFAB1j6-_zE,0,anything,anything,anything,13,13,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,False,,,
+cnQ2akEoFnE_1452810_1459670,cnQ2akEoFnE,0,prd,PRD,prd,4,4,True,exact,3,"[[4, 5], [5, 6], [6, 7]]",False,False,True,True,4,7,bê rờ đê
+cnQ2akEoFnE_2041730_2050420,cnQ2akEoFnE,0,prd,PRD,prd,5,5,True,exact,3,"[[5, 6], [6, 7], [7, 8]]",False,False,True,True,5,8,pê ra đê
+cnQ2akEoFnE_50060_58710,cnQ2akEoFnE,0,prd,PRD,prd,16,16,True,exact,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,True,15,18,pê trờ đê
+cnQ2akEoFnE_685020_692410,cnQ2akEoFnE,0,prd,PRD,prd,28,28,True,exact,3,"[[28, 29], [29, 30], [30, 31]]",False,False,True,True,28,31,pơ rồi đê
+d66UqBhdNNA_2593280_2604070,d66UqBhdNNA,0,debugging,debugging,debugging,23,23,True,exact,3,"[[32, 33], [33, 34], [34, 35]]",False,False,True,True,32,35,đi bớt ghen
+d66UqBhdNNA_4968540_4977070,d66UqBhdNNA,0,execute,execute,execute,17,17,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,True,13,16,à sờ kiu
+d66UqBhdNNA_6323500_6331830,d66UqBhdNNA,0,uni,Uni,uni,23,23,True,exact,2,"[[23, 24], [24, 25]]",False,False,True,True,23,25,jun này
+d66UqBhdNNA_7369850_7376490,d66UqBhdNNA,0,shortcut,shortcut,shortcut,10,10,True,exact,2,"[[10, 11], [11, 12]]",False,False,True,True,10,12,sách kết
+dggP2GTFz4o_2857280_2866050,dggP2GTFz4o,0,supervisor,Supervisor,supervisor,25,25,True,exact,4,"[[24, 25], [25, 26], [26, 27], [27, 28]]",False,False,True,True,24,28,siêu bơ vai dở
+dtvytMgi62Q_1321090_1327750,dtvytMgi62Q,0,expose,expose,expose,16,16,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,False,,,
+dtvytMgi62Q_1439400_1447750,dtvytMgi62Q,0,excellent,Excellent,excellent,22,22,True,exact,3,"[[24, 25], [25, 26], [26, 27]]",False,False,True,False,,,
+dtvytMgi62Q_1741260_1749150,dtvytMgi62Q,0,agile,agile,agile,18,18,True,exact,4,"[[19, 20], [20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+dtvytMgi62Q_1817780_1827030,dtvytMgi62Q,0,difference,difference,difference,40,40,True,exact,2,"[[41, 42], [42, 43]]",False,False,True,False,,,
+dtvytMgi62Q_846510_855520,dtvytMgi62Q,0,coaster,coaster,coaster,19,19,True,exact,3,"[[18, 19], [19, 20], [20, 21]]",False,False,True,False,,,
+dtvytMgi62Q_846510_855520,dtvytMgi62Q,1,roller,roller,roller,18,18,True,exact,3,"[[17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+e0svbEriIeg_165460_175650,e0svbEriIeg,0,section,section,section,11,11,True,exact,1,"[[11, 12]]",True,False,True,True,11,12,action
+e0svbEriIeg_197980_206380,e0svbEriIeg,0,sketch,sketch,sketch,1,1,True,exact,6,"[[1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7]]",False,False,True,False,,,
+e_s3KQzNEyY_1327350_1334870,e_s3KQzNEyY,0,pte,PTE,pte,2,2,True,exact,4,"[[2, 3], [3, 4], [4, 5], [5, 6]]",False,False,True,False,,,
+e_s3KQzNEyY_451170_457290,e_s3KQzNEyY,0,duty,duty,duty,12,12,True,exact,3,"[[12, 13], [13, 14], [14, 15]]",False,False,True,False,,,
+e_s3KQzNEyY_605880_613690,e_s3KQzNEyY,0,duty,duty,duty,22,22,True,exact,3,"[[21, 22], [22, 23], [23, 24]]",False,False,True,False,,,
+e_s3KQzNEyY_626690_636300,e_s3KQzNEyY,0,duty,duty,duty,38,38,True,exact,4,"[[42, 43], [43, 44], [44, 45], [45, 46]]",False,False,True,False,,,
+emS04Z04W1k_3780_13110,emS04Z04W1k,0,in-ear,in-ear,in-ear,17,17,True,exact,2,"[[16, 17], [17, 18]]",False,False,True,True,16,18,in y
+f0MqbXMcaZM_177250_184860,f0MqbXMcaZM,0,dpr,dpr,dpr,8,8,True,exact,4,"[[8, 9], [9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+f0MqbXMcaZM_228020_235430,f0MqbXMcaZM,0,dpr,dpr,dpr,17,17,True,exact,1,"[[19, 20]]",True,False,True,False,,,
+f0MqbXMcaZM_261800_269610,f0MqbXMcaZM,0,dpr,dpr,dpr,21,21,True,exact,2,"[[25, 26], [26, 27]]",False,False,True,True,25,27,db đò
+f0MqbXMcaZM_64800_73130,f0MqbXMcaZM,0,dpr,dpr,dpr,25,25,True,exact,2,"[[31, 32], [32, 33]]",False,False,True,True,31,33,db r
+fHdUG98cJWU_12840_21020,fHdUG98cJWU,0,second-hand,second hand,second hand,28,29,True,exact,3,"[[30, 32], [30, 33], [31, 33]]",False,False,True,True,30,33,xét tỉ thế
+fHdUG98cJWU_356770_365080,fHdUG98cJWU,0,second-hand,second hand,second hand,6,7,True,exact,3,"[[6, 8], [6, 9], [7, 9]]",False,False,True,False,,,
+fHdUG98cJWU_49810_55320,fHdUG98cJWU,0,second-hand,second hand,second hand,23,24,True,exact,3,"[[22, 24], [22, 25], [23, 25]]",False,False,True,False,,,
+fQtfiOMnnoI_250770_259290,fQtfiOMnnoI,0,dd,DD,dd,6,6,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,True,8,10,đi đi
+fQtfiOMnnoI_325350_335210,fQtfiOMnnoI,1,tax,tax,tax,26,26,True,exact,2,"[[31, 32], [32, 33]]",False,False,True,False,,,
+fQtfiOMnnoI_671470_679410,fQtfiOMnnoI,0,operational,operational,operational,9,9,True,exact,2,"[[9, 10], [10, 11]]",False,False,True,False,,,
+fn7bHlxqUbY_2854910_2862550,fn7bHlxqUbY,0,political,political,political,20,20,True,exact,1,"[[18, 19]]",True,False,True,False,,,
+fn7bHlxqUbY_4733230_4741820,fn7bHlxqUbY,0,relocation,relocation,relocation,10,10,True,exact,3,"[[7, 8], [8, 8], [8, 9]]",False,True,True,False,,,
+fn7bHlxqUbY_575770_583880,fn7bHlxqUbY,0,principal,principal,principal,1,1,True,exact,3,"[[1, 2], [2, 3], [3, 4]]",False,False,True,False,,,
+g7rABOkk1cU_1023000_1033540,g7rABOkk1cU,0,related,related,related,23,23,True,exact,3,"[[23, 24], [24, 25], [25, 26]]",False,False,True,False,,,
+g7rABOkk1cU_2869460_2878610,g7rABOkk1cU,0,span,span,span,51,51,True,exact,1,"[[52, 53]]",True,False,True,True,52,53,pin
+g7rABOkk1cU_6028650_6036770,g7rABOkk1cU,0,legit,legit,legit,9,9,True,exact,1,"[[12, 13]]",True,False,True,False,,,
+get_UJkVJ64_1735610_1743980,get_UJkVJ64,0,achieve,achieve,achieve,3,3,True,exact,3,"[[3, 4], [4, 5], [5, 6]]",False,False,True,False,,,
+get_UJkVJ64_515390_523720,get_UJkVJ64,0,mountain,mountain,mountain,5,5,True,exact,2,"[[5, 6], [6, 7]]",False,False,True,True,5,7,môn từng
+get_UJkVJ64_900630_911040,get_UJkVJ64,0,prime,Prime,prime,6,6,True,exact,2,"[[5, 6], [6, 6]]",False,True,True,False,,,
+get_UJkVJ64_941850_952760,get_UJkVJ64,0,prime,prime,prime,11,11,True,exact,1,"[[11, 12]]",True,False,True,True,11,12,times
+ggYexGC607o_300_6260,ggYexGC607o,0,pdrn,pdrn,pdrn,21,21,True,exact,1,"[[21, 22]]",True,False,True,True,21,22,pdrn
+ggYexGC607o_32340_40760,ggYexGC607o,0,pdrn,pdrn,pdrn,21,21,True,exact,2,"[[24, 25], [25, 26]]",False,False,True,False,,,
+ggYexGC607o_6260_15360,ggYexGC607o,0,pdrn,pdrn,pdrn,23,23,True,exact,6,"[[23, 24], [24, 25], [25, 26], [26, 27], [27, 28], [28, 29]]",False,False,True,False,,,
+gs9cOz3XtXA_194710_202450,gs9cOz3XtXA,0,repair,repair,repair,16,16,True,exact,2,"[[16, 17], [17, 18]]",False,False,True,True,16,18,tỷ ba
+gs9cOz3XtXA_212400_221500,gs9cOz3XtXA,0,repair,repair.,repair,8,8,True,exact,3,"[[8, 9], [9, 10], [10, 11]]",False,False,True,False,,,
+gs9cOz3XtXA_77120_85240,gs9cOz3XtXA,0,repair,repair,repair,4,4,True,exact,2,"[[4, 5], [5, 6]]",False,False,True,True,4,6,rì be
+hECrKXEzA3w_1169210_1175790,hECrKXEzA3w,0,segmentation,segmentation,segmentation,11,11,True,exact,4,"[[10, 11], [11, 12], [12, 13], [13, 14]]",False,False,True,True,10,14,sẽ bình tay chuyển
+hECrKXEzA3w_1592810_1601740,hECrKXEzA3w,0,agenda,agenda,agenda,9,9,True,exact,3,"[[9, 10], [10, 11], [11, 12]]",False,False,True,True,9,12,a gien đa
+hECrKXEzA3w_237190_246120,hECrKXEzA3w,0,centric,centric,centric,22,22,True,exact,4,"[[19, 20], [20, 21], [21, 22], [22, 23]]",False,False,True,False,,,
+hECrKXEzA3w_2706190_2716020,hECrKXEzA3w,0,centric,centric,centric,11,11,True,exact,1,"[[11, 12]]",True,False,True,False,,,
+hECrKXEzA3w_385010_392500,hECrKXEzA3w,0,everyday,Everyday,everyday,4,4,True,exact,2,"[[4, 5], [5, 6]]",False,False,True,False,,,
+hbiQNO51sQM_2191740_2199920,hbiQNO51sQM,0,criticism,criticism,criticism,12,12,True,exact,6,"[[7, 7], [7, 8], [8, 8], [8, 9], [9, 9], [9, 10]]",False,True,True,False,,,
+hbiQNO51sQM_2401660_2410780,hbiQNO51sQM,0,tricky,tricky,tricky,21,21,True,exact,2,"[[16, 17], [17, 17]]",False,True,True,False,,,
+hbiQNO51sQM_3709570_3717350,hbiQNO51sQM,0,mitigation,mitigation,mitigation,19,19,True,exact,1,"[[19, 20]]",True,False,True,False,,,
+hbiQNO51sQM_4161860_4170050,hbiQNO51sQM,0,publishing,Publishing,publishing,17,17,True,exact,2,"[[17, 18], [18, 19]]",False,False,True,True,17,19,public parkland
+hbiQNO51sQM_4614320_4620910,hbiQNO51sQM,0,percentage,percentage,percentage,13,13,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,False,,,
+hcK8mFDV1H8_1671120_1681490,hcK8mFDV1H8,0,typical,Typical,typical,26,26,True,exact,5,"[[27, 28], [28, 29], [29, 30], [30, 31], [31, 32]]",False,False,True,False,,,
+hcK8mFDV1H8_4947050_4957680,hcK8mFDV1H8,0,either,either,either,15,15,True,exact,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+hcK8mFDV1H8_5141510_5151450,hcK8mFDV1H8,1,loser,loser,loser,22,22,True,exact,2,"[[22, 23], [23, 24]]",False,False,True,True,22,24,lũ giờ
+hcK8mFDV1H8_5905640_5913220,hcK8mFDV1H8,0,dividend,dividend,dividend,7,7,True,exact,1,"[[7, 8]]",True,False,True,False,,,
+hl0Kl94_FwI_3047510_3055570,hl0Kl94_FwI,0,locate,locate,locate,9,9,True,exact,3,"[[9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+hl0Kl94_FwI_6374560_6383030,hl0Kl94_FwI,0,polish,polish,polish,12,12,True,exact,1,"[[11, 12]]",True,False,True,True,11,12,polish
+hl0Kl94_FwI_6683810_6690640,hl0Kl94_FwI,0,transactional,transactional,transactional,16,16,True,exact,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+hl0Kl94_FwI_7162370_7172870,hl0Kl94_FwI,0,helpful,helpful,helpful,45,45,True,exact,2,"[[42, 43], [43, 44]]",False,False,True,True,42,44,hát phương
+hl0Kl94_FwI_7170610_7178160,hl0Kl94_FwI,0,honest,Honest,honest,14,14,True,exact,1,"[[13, 13]]",True,True,False,False,,,
+jB5TkiyJQds_1022960_1030930,jB5TkiyJQds,0,wireless,Wireless,wireless,13,13,True,exact,1,"[[13, 14]]",True,False,True,False,,,
+jB5TkiyJQds_1176520_1186610,jB5TkiyJQds,0,sd,SD,sd,26,26,True,exact,2,"[[35, 36], [36, 37]]",False,False,True,True,35,37,ét đê
+jB5TkiyJQds_1483700_1493340,jB5TkiyJQds,0,wireless,Wireless,wireless,9,9,True,exact,1,"[[9, 10]]",True,False,True,False,,,
+jB5TkiyJQds_244830_253340,jB5TkiyJQds,0,tripod,tripod,tripod,12,12,True,exact,1,"[[9, 10]]",True,False,True,True,9,10,tripoli
+jB5TkiyJQds_348540_357290,jB5TkiyJQds,0,kindle,Kindle,kindle,27,27,True,exact,2,"[[25, 26], [26, 27]]",False,False,True,True,25,27,kinh đô
+jNfe89JCV8o_1380100_1387920,jNfe89JCV8o,0,funding,funding,funding,26,26,True,exact,2,"[[25, 26], [26, 27]]",False,False,True,False,,,
+jNfe89JCV8o_2561580_2570050,jNfe89JCV8o,0,ltv,LTV,ltv,35,35,True,exact,3,"[[34, 35], [35, 36], [36, 37]]",False,False,True,True,34,37,eo chi vi
+jNfe89JCV8o_3814070_3822850,jNfe89JCV8o,0,betting,betting,betting,9,9,True,exact,1,"[[13, 14]]",True,False,True,True,13,14,casting
+jNfe89JCV8o_4111540_4122370,jNfe89JCV8o,0,diversify,diversify,diversify,38,38,True,exact,4,"[[38, 39], [39, 40], [40, 41], [41, 42]]",False,False,True,True,38,42,đa và sê phai
+jTcMeFGstco_7470_16690,jTcMeFGstco,0,copywriter,copywriter,copywriter,17,17,True,exact,1,"[[18, 19]]",True,False,True,True,18,19,copywriter
+jgaSp_2FTKw_11120_19630,jgaSp_2FTKw,0,rapid,Rapid,rapid,25,25,True,exact,3,"[[24, 25], [25, 26], [26, 27]]",False,False,True,False,,,
+jgaSp_2FTKw_18890_26680,jgaSp_2FTKw,0,rapid,Rapid,rapid,13,13,True,exact,2,"[[13, 14], [14, 15]]",False,False,True,False,,,
+jgaSp_2FTKw_558600_568790,jgaSp_2FTKw,0,rapid,Rapid,rapid,38,38,True,exact,4,"[[36, 37], [37, 38], [38, 39], [39, 40]]",False,False,True,False,,,
+jgaSp_2FTKw_687090_692870,jgaSp_2FTKw,0,rapid,Rapid,rapid,14,14,True,exact,1,"[[14, 15]]",True,False,True,False,,,
+kEwTEiMmC28_1778970_1787750,kEwTEiMmC28,0,icu,ICU,icu,15,15,True,exact,1,"[[14, 15]]",True,False,True,False,,,
+kEwTEiMmC28_3176800_3187560,kEwTEiMmC28,0,orientation,orientation,orientation,23,23,True,exact,3,"[[22, 23], [23, 24], [24, 25]]",False,False,True,False,,,
+kEwTEiMmC28_4004860_4011690,kEwTEiMmC28,0,jci,JCI,jci,13,13,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,True,13,16,chơi xe ai
+kEwTEiMmC28_4012250_4021460,kEwTEiMmC28,0,jci,JCI,jci,10,10,True,exact,3,"[[9, 10], [10, 11], [11, 12]]",False,False,True,True,9,12,chê xê ai
+kEwTEiMmC28_7131500_7138430,kEwTEiMmC28,0,jci,JCI,jci,17,17,True,exact,3,"[[18, 19], [19, 20], [20, 21]]",False,False,True,False,,,
+kZlpR6rQdy8_1476410_1485830,kZlpR6rQdy8,0,optimization,optimization,optimization,15,15,True,exact,5,"[[17, 18], [18, 19], [19, 20], [20, 21], [21, 22]]",False,False,True,False,,,
+kZlpR6rQdy8_1691120_1697260,kZlpR6rQdy8,0,dynamic,dynamic,dynamic,10,10,True,exact,5,"[[12, 13], [13, 14], [14, 15], [15, 16], [16, 17]]",False,False,True,False,,,
+kZlpR6rQdy8_2088690_2096900,kZlpR6rQdy8,0,force,force,force,16,16,True,exact,1,"[[16, 17]]",True,False,True,True,16,17,phốt
+l-orK-g2TrM_321230_328130,l-orK-g2TrM,0,fader,fader,fader,4,4,True,exact,1,"[[4, 5]]",True,False,True,True,4,5,federer
+l-orK-g2TrM_323790_332590,l-orK-g2TrM,0,fader,fader,fader,18,18,True,exact,2,"[[18, 19], [19, 20]]",False,False,True,True,18,20,phây đờ
+l-orK-g2TrM_335860_344900,l-orK-g2TrM,0,fader,fader,fader,6,6,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+l-orK-g2TrM_352450_362300,l-orK-g2TrM,0,fader,fader,fader,19,19,True,exact,2,"[[19, 20], [20, 21]]",False,False,True,True,19,21,phía đời
+lQiWch4kz34_3312510_3320980,lQiWch4kz34,0,mbs,MBS,mbs,11,11,True,exact,2,"[[12, 13], [13, 14]]",False,False,True,True,12,14,mở vs
+lQiWch4kz34_3696530_3705290,lQiWch4kz34,0,vpx,VPX,vpx,8,8,True,exact,5,"[[6, 7], [7, 8], [8, 9], [9, 10], [10, 11]]",False,False,True,False,,,
+lcgC5gNkuuQ_382390_391680,lcgC5gNkuuQ,0,bio,Bio,bio,10,10,True,exact,2,"[[10, 11], [11, 12]]",False,False,True,False,,,
+lcgC5gNkuuQ_421910_429770,lcgC5gNkuuQ,0,pack,pack,pack,5,5,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+lcgC5gNkuuQ_63620_73490,lcgC5gNkuuQ,0,pack,pack,pack,23,23,True,exact,2,"[[26, 27], [27, 28]]",False,False,True,True,26,28,vách cái
+lcgC5gNkuuQ_63620_73490,lcgC5gNkuuQ,1,gear,gear,gear,38,38,True,exact,1,"[[43, 44]]",True,False,True,False,,,
+lcgC5gNkuuQ_646320_653790,lcgC5gNkuuQ,0,gear,gear,gear,27,27,True,exact,3,"[[28, 29], [29, 29], [29, 30]]",False,True,True,False,,,
+lcgC5gNkuuQ_73670_81150,lcgC5gNkuuQ,0,secret,Secret,secret,24,24,True,exact,2,"[[26, 27], [27, 28]]",False,False,True,True,26,28,xích lực
+mEjX22V5anw_5563830_5572200,mEjX22V5anw,0,lazy,Lazy,lazy,5,5,True,exact,1,"[[4, 5]]",True,False,True,False,,,
+mEjX22V5anw_5769580_5779240,mEjX22V5anw,0,lazy,lazy,lazy,12,12,True,exact,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+mSZVJ0jS1X0_1271040_1279720,mSZVJ0jS1X0,0,legit,legit,legit,31,31,True,exact,2,"[[35, 36], [36, 37]]",False,False,True,False,,,
+mSZVJ0jS1X0_1642040_1651790,mSZVJ0jS1X0,0,inflation,inflation,inflation,17,17,True,exact,3,"[[19, 20], [20, 21], [21, 22]]",False,False,True,False,,,
+mSZVJ0jS1X0_1924020_1931110,mSZVJ0jS1X0,0,secure,secure,secure,19,19,True,exact,1,"[[18, 19]]",True,False,True,True,18,19,secure
+mSZVJ0jS1X0_3179120_3187440,mSZVJ0jS1X0,0,citizenship,citizenship,citizenship,5,5,True,exact,4,"[[11, 12], [12, 13], [13, 14], [14, 15]]",False,False,True,True,11,15,à xi từn síp
+mdgG2D9Qjl8_157770_166640,mdgG2D9Qjl8,0,esl,ESL,esl,10,10,True,exact,3,"[[12, 13], [13, 14], [14, 15]]",False,False,True,True,12,15,i a sao
+mdgG2D9Qjl8_4219920_4228680,mdgG2D9Qjl8,0,grad,grad,grad,15,15,True,exact,3,"[[13, 14], [14, 14], [14, 15]]",False,True,True,False,,,
+mdgG2D9Qjl8_4748480_4761120,mdgG2D9Qjl8,0,ed,ED,ed,21,21,True,exact,1,"[[17, 18]]",True,False,True,True,17,18,idlib
+mdgG2D9Qjl8_4748480_4761120,mdgG2D9Qjl8,1,icu,ICU,icu,24,24,True,exact,1,"[[19, 20]]",True,False,True,False,,,
+mdgG2D9Qjl8_4867110_4874890,mdgG2D9Qjl8,0,cancel,cancel,cancel,19,19,True,exact,1,"[[19, 20]]",True,False,True,False,,,
+mfVul2ImMAc_182520_190440,mfVul2ImMAc,0,sample,sample,sample,31,31,True,exact,1,"[[31, 32]]",True,False,True,False,,,
+mfVul2ImMAc_197510_205960,mfVul2ImMAc,0,sample,sample,sample,8,8,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,True,8,10,sam bộ
+mfVul2ImMAc_253410_260920,mfVul2ImMAc,0,finish,Finish,finish,21,21,True,exact,5,"[[23, 24], [24, 25], [25, 26], [26, 27], [27, 28]]",False,False,True,False,,,
+mfVul2ImMAc_45990_53640,mfVul2ImMAc,0,claim,Claim,claim,12,12,True,exact,3,"[[14, 15], [15, 16], [16, 17]]",False,False,True,False,,,
+mfVul2ImMAc_69980_76990,mfVul2ImMAc,0,choice,choice,choice,9,9,True,exact,1,"[[10, 11]]",True,False,True,True,10,11,choi
+moKmLdsMkvg_1187550_1197280,moKmLdsMkvg,0,spending,spending,spending,10,10,True,exact,2,"[[9, 10], [10, 11]]",False,False,True,True,9,11,che ninh
+moKmLdsMkvg_4567940_4576530,moKmLdsMkvg,0,utilize,utilize,utilize,12,12,True,exact,3,"[[12, 13], [13, 14], [14, 15]]",False,False,True,True,12,15,như truy lai
+moKmLdsMkvg_4605890_4614960,moKmLdsMkvg,0,conduct,conduct,conduct,3,3,True,exact,2,"[[7, 8], [8, 9]]",False,False,True,True,7,9,con đắp
+moKmLdsMkvg_887620_895900,moKmLdsMkvg,0,salesman,salesman,salesman,26,26,True,exact,3,"[[29, 30], [30, 31], [31, 32]]",False,False,True,False,,,
+moKmLdsMkvg_977420_985770,moKmLdsMkvg,0,salesman,salesman,salesman,23,23,True,exact,2,"[[24, 25], [25, 26]]",False,False,True,True,24,26,seoul man
+nCVDg40aoeY_113420_119570,nCVDg40aoeY,0,overview,overview,overview,24,24,True,exact,1,"[[24, 25]]",True,False,True,True,24,25,view
+nCVDg40aoeY_1315380_1324440,nCVDg40aoeY,0,hook,Hook,hook,5,5,True,exact,5,"[[3, 4], [4, 4], [4, 5], [5, 5], [5, 6]]",False,True,True,False,,,
+nCVDg40aoeY_35640_49610,nCVDg40aoeY,0,beginner,beginner,beginner,35,35,True,exact,2,"[[34, 35], [35, 36]]",False,False,True,True,34,36,beginn ở
+nIBAdlY1GQ0_277940_290870,nIBAdlY1GQ0,0,kdh,KDH,kdh,13,13,True,exact,1,"[[13, 14]]",True,False,True,True,13,14,kdh
+nIBAdlY1GQ0_502120_510730,nIBAdlY1GQ0,0,hhv,HHV,hhv,10,10,True,exact,3,"[[10, 11], [11, 12], [12, 13]]",False,False,True,False,,,
+nIBAdlY1GQ0_547880_553920,nIBAdlY1GQ0,0,hhv,HHV,hhv,2,2,True,exact,3,"[[4, 5], [5, 6], [6, 7]]",False,False,True,True,4,7,hát hát vê
+nIBAdlY1GQ0_574730_583230,nIBAdlY1GQ0,0,hhv,HHV,hhv,2,2,True,exact,4,"[[2, 3], [3, 4], [4, 5], [5, 6]]",False,False,True,False,,,
+nVmjdcrXknM_1380_13380,nVmjdcrXknM,0,downtown,downtown,downtown,30,30,True,exact,1,"[[32, 33]]",True,False,True,False,,,
+nVmjdcrXknM_34300_42390,nVmjdcrXknM,0,downtown,downtown,downtown,22,22,True,exact,2,"[[24, 25], [25, 26]]",False,False,True,True,24,26,đao trao
+nVmjdcrXknM_393810_401000,nVmjdcrXknM,0,caramel,caramel,caramel,2,2,True,exact,5,"[[1, 2], [2, 2], [2, 3], [3, 3], [3, 4]]",False,True,True,False,,,
+nVmjdcrXknM_89420_95540,nVmjdcrXknM,0,caramel,caramel,caramel,4,4,True,exact,4,"[[4, 5], [5, 6], [6, 7], [7, 8]]",False,False,True,False,,,
+nb2QK5pwH40_283450_290590,nb2QK5pwH40,0,actively,actively,actively,18,18,True,exact,4,"[[18, 19], [19, 20], [20, 21], [21, 22]]",False,False,True,False,,,
+nb2QK5pwH40_3321890_3329730,nb2QK5pwH40,0,advanced,Advanced,advanced,14,14,True,exact,2,"[[14, 14], [14, 15]]",False,True,True,False,,,
+nb2QK5pwH40_3425550_3434510,nb2QK5pwH40,0,genuine,Genuine,genuine,25,25,True,exact,3,"[[26, 26], [26, 27], [27, 27]]",False,True,True,False,,,
+nb2QK5pwH40_3458180_3468210,nb2QK5pwH40,0,hiring,hiring,hiring,25,25,True,exact,6,"[[28, 29], [29, 30], [30, 31], [31, 32], [32, 33], [33, 34]]",False,False,True,False,,,
+nb2QK5pwH40_3979940_3987530,nb2QK5pwH40,0,net-zero,net zero,net zero,15,16,True,exact,5,"[[13, 14], [13, 15], [14, 14], [14, 15], [15, 15]]",False,True,True,False,,,
+nfnWMPJI7cE_1840970_1848930,nfnWMPJI7cE,0,expose,expose,expose,35,35,True,exact,2,"[[35, 36], [36, 37]]",False,False,True,False,,,
+o4DBEqIlWik_1541080_1549830,o4DBEqIlWik,0,horizontal,horizontal,horizontal,9,9,True,exact,5,"[[9, 10], [10, 11], [11, 12], [12, 13], [13, 14]]",False,False,True,False,,,
+o4DBEqIlWik_240110_248970,o4DBEqIlWik,0,sentiment,sentiment,sentiment,5,5,True,exact,2,"[[5, 6], [6, 7]]",False,False,True,False,,,
+o4DBEqIlWik_4629980_4638090,o4DBEqIlWik,0,allow,allow,allow,9,9,True,exact,2,"[[7, 7], [7, 8]]",False,True,True,False,,,
+o4DBEqIlWik_4664920_4670170,o4DBEqIlWik,0,canvas,canvas,canvas,0,0,True,exact,5,"[[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]",False,False,True,False,,,
+o4DBEqIlWik_4884060_4892490,o4DBEqIlWik,0,remove,remove,remove,9,9,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,False,,,
+oKNBD-J4cvE_1013760_1024880,oKNBD-J4cvE,0,creating,creating,creating,22,22,True,exact,1,"[[23, 24]]",True,False,True,True,23,24,rating
+oKNBD-J4cvE_1343300_1352190,oKNBD-J4cvE,0,birthday,Birthday,birthday,9,9,True,exact,4,"[[9, 10], [10, 11], [11, 12], [12, 13]]",False,False,True,False,,,
+oKNBD-J4cvE_1388600_1397090,oKNBD-J4cvE,0,birthday,birthday,birthday,22,22,True,exact,2,"[[21, 22], [22, 23]]",False,False,True,True,21,23,bớt đay
+oKNBD-J4cvE_355330_361790,oKNBD-J4cvE,0,az,AZ,az,16,16,True,exact,1,"[[15, 16]]",True,False,True,True,15,16,ax
+oSkEKIKqXqo_1917720_1928120,oSkEKIKqXqo,0,nomination,nomination,nomination,15,15,True,exact,1,"[[19, 20]]",True,False,True,False,,,
+oSkEKIKqXqo_2225820_2234150,oSkEKIKqXqo,0,metal,Metal,metal,29,29,True,exact,2,"[[29, 30], [30, 31]]",False,False,True,False,,,
+oSkEKIKqXqo_2329210_2336960,oSkEKIKqXqo,0,quantity,quantity,quantity,12,12,True,exact,5,"[[12, 13], [13, 14], [14, 15], [15, 16], [16, 17]]",False,False,True,False,,,
+oSkEKIKqXqo_334120_342650,oSkEKIKqXqo,0,budgeting,budgeting,budgeting,23,23,True,exact,1,"[[23, 24]]",True,False,True,True,23,24,marketing
+ogsNHk1LSBM_1555940_1565720,ogsNHk1LSBM,0,encourage,encourage,encourage,10,10,True,exact,3,"[[10, 11], [11, 12], [12, 13]]",False,False,True,False,,,
+ogsNHk1LSBM_277770_285720,ogsNHk1LSBM,0,naturally,naturally,naturally,14,14,True,exact,3,"[[18, 19], [19, 20], [20, 21]]",False,False,True,False,,,
+ogsNHk1LSBM_495550_503720,ogsNHk1LSBM,0,faster,faster,faster,1,1,True,exact,2,"[[1, 2], [2, 3]]",False,False,True,False,,,
+ogsNHk1LSBM_533500_540020,ogsNHk1LSBM,0,getting,getting,getting,7,7,True,exact,6,"[[7, 8], [8, 9], [9, 10], [10, 11], [11, 12], [12, 13]]",False,False,True,False,,,
+omTIzJqCvaA_1480100_1488770,omTIzJqCvaA,0,methicillin,methicillin,methicillin,7,7,True,exact,1,"[[8, 9]]",True,False,True,True,8,9,insulin
+omTIzJqCvaA_1480100_1488770,omTIzJqCvaA,1,vancomycin,vancomycin,vancomycin,14,14,True,exact,3,"[[15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+omTIzJqCvaA_1694390_1702160,omTIzJqCvaA,0,methicillin,methicillin,methicillin,2,2,True,exact,4,"[[3, 4], [4, 5], [5, 6], [6, 7]]",False,False,True,True,3,7,mê tít sơ lin
+omTIzJqCvaA_3334770_3344520,omTIzJqCvaA,0,enterovirus,enterovirus,enterovirus,27,27,True,exact,3,"[[31, 32], [32, 33], [33, 34]]",False,False,True,False,,,
+omTIzJqCvaA_369580_377470,omTIzJqCvaA,0,penicillin,Penicillin,penicillin,16,16,True,exact,1,"[[19, 20]]",True,False,True,False,,,
+p7QEb9HjNPQ_193820_202750,p7QEb9HjNPQ,0,regional,regional,regional,32,32,True,exact,5,"[[33, 34], [34, 35], [35, 36], [36, 37], [37, 38]]",False,False,True,False,,,
+p7QEb9HjNPQ_200470_208760,p7QEb9HjNPQ,0,position,position,position,9,9,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,True,13,16,pê ri xừn
+p7QEb9HjNPQ_227070_235170,p7QEb9HjNPQ,0,likely,likely,likely,1,1,True,exact,2,"[[1, 2], [2, 3]]",False,False,True,True,1,3,lyc ly
+p7QEb9HjNPQ_424460_435690,p7QEb9HjNPQ,0,construction,construction,construction,27,27,True,exact,3,"[[33, 34], [34, 35], [35, 36]]",False,False,True,True,33,36,cần sáp sìn
+p7QEb9HjNPQ_946820_954770,p7QEb9HjNPQ,0,button,button,button,18,18,True,exact,2,"[[20, 21], [21, 22]]",False,False,True,False,,,
+pJ_AdMju-Y0_1333500_1342900,pJ_AdMju-Y0,0,week,week,week,33,33,True,exact,1,"[[29, 30]]",True,False,True,False,,,
+pJ_AdMju-Y0_1420920_1431120,pJ_AdMju-Y0,0,hdc,HDC,hdc,9,9,True,exact,1,"[[8, 9]]",True,False,True,False,,,
+pJ_AdMju-Y0_726870_739900,pJ_AdMju-Y0,0,ctd,CTD,ctd,55,55,True,exact,1,"[[49, 50]]",True,False,True,False,,,
+pJqhZKGlfOE_12010_19870,pJqhZKGlfOE,0,breakdown,breakdown,breakdown,16,16,True,exact,1,"[[16, 17]]",True,False,True,True,16,17,britney
+pJqhZKGlfOE_215840_223570,pJqhZKGlfOE,0,retest,retest,retest,18,18,True,exact,1,"[[17, 18]]",True,False,True,True,17,18,gates
+pJqhZKGlfOE_34460_41470,pJqhZKGlfOE,0,breakdown,breakdown,breakdown,5,5,True,exact,1,"[[5, 6]]",True,False,True,True,5,6,breakout
+pynVE6Fu-S4_111610_119580,pynVE6Fu-S4,0,financing,financing,financing,3,3,True,exact,1,"[[4, 5]]",True,False,True,True,4,5,finance
+pynVE6Fu-S4_204250_213010,pynVE6Fu-S4,0,financing,financing,financing,10,10,True,exact,1,"[[12, 13]]",True,False,True,True,12,13,finance
+pynVE6Fu-S4_220060_229560,pynVE6Fu-S4,0,financing,financing,financing,10,10,True,exact,3,"[[12, 13], [13, 14], [14, 15]]",False,False,True,False,,,
+pynVE6Fu-S4_49580_57670,pynVE6Fu-S4,0,fee,fee,fee,25,25,True,exact,1,"[[25, 26]]",True,False,True,True,25,26,phi
+q2cA2lgT1Tc_1025110_1033440,q2cA2lgT1Tc,0,feminine,feminine,feminine,4,4,True,exact,3,"[[5, 6], [6, 7], [7, 8]]",False,False,True,True,5,8,đe ma ninh
+q2cA2lgT1Tc_2487430_2494890,q2cA2lgT1Tc,0,transportation,transportation,transportation,10,10,True,exact,2,"[[8, 9], [9, 10]]",False,False,True,True,8,10,truyền hình
+q2cA2lgT1Tc_390450_398980,q2cA2lgT1Tc,0,interactive,interactive,interactive,7,7,True,exact,2,"[[7, 8], [8, 9]]",False,False,True,True,7,9,interách thiết
+q2cA2lgT1Tc_433390_442240,q2cA2lgT1Tc,0,diploma,diploma,diploma,9,9,True,exact,1,"[[8, 9]]",True,False,True,True,8,9,điproma
+qY-HQESTba8_1355160_1364120,qY-HQESTba8,0,perspective,perspective,perspective,18,18,True,exact,2,"[[18, 19], [19, 20]]",False,False,True,True,18,20,persuặt tỉnh
+qY-HQESTba8_150090_159480,qY-HQESTba8,0,bio,bio,bio,19,19,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,True,15,17,ba yêu
+qY-HQESTba8_1736620_1746870,qY-HQESTba8,0,canvas,canvas,canvas,21,21,True,exact,3,"[[22, 23], [23, 24], [24, 25]]",False,False,True,False,,,
+qY-HQESTba8_47300_54660,qY-HQESTba8,0,episode,episode,episode,6,6,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+qY-HQESTba8_495780_505650,qY-HQESTba8,0,draw,Draw,draw,26,26,True,exact,2,"[[32, 33], [33, 34]]",False,False,True,True,32,34,đờ rô
+qZMvHs0MTRg_132750_141410,qZMvHs0MTRg,0,reading,reading,reading,33,33,True,exact,2,"[[32, 33], [33, 34]]",False,False,True,True,32,34,rét đinh
+qZMvHs0MTRg_399700_407740,qZMvHs0MTRg,0,agenda,agenda,agenda,12,12,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,False,,,
+qZMvHs0MTRg_565030_570800,qZMvHs0MTRg,0,interviewer,interviewer,interviewer,17,17,True,exact,1,"[[17, 18]]",True,False,True,False,,,
+qZMvHs0MTRg_785160_797920,qZMvHs0MTRg,0,reading,reading,reading,32,32,True,exact,1,"[[31, 32]]",True,False,True,True,31,32,britney
+qZMvHs0MTRg_785160_797920,qZMvHs0MTRg,1,listening,listening,listening,35,35,True,exact,2,"[[34, 35], [35, 36]]",False,False,True,True,34,36,disney ninh
+qZMvHs0MTRg_797970_809810,qZMvHs0MTRg,0,overnight,overnight,overnight,24,24,True,exact,3,"[[26, 27], [27, 28], [28, 29]]",False,False,True,True,26,29,ấu vừa nay
+rK5w02GICWQ_2833640_2842280,rK5w02GICWQ,0,following,following,following,17,17,True,exact,1,"[[15, 16]]",True,False,True,True,15,16,forum
+rK5w02GICWQ_2964190_2972500,rK5w02GICWQ,0,following,following,following,10,10,True,exact,2,"[[10, 11], [11, 12]]",False,False,True,True,10,12,pho luyn
+s0mDZm0GwVI_2183870_2194070,s0mDZm0GwVI,0,watcher,watcher,watcher,20,20,True,exact,3,"[[19, 20], [20, 20], [20, 21]]",False,True,True,False,,,
+s0mDZm0GwVI_43900_52230,s0mDZm0GwVI,0,balancing,balancing,balancing,19,19,True,exact,3,"[[17, 18], [18, 19], [19, 20]]",False,False,True,True,17,20,ba lần sinh
+s0mDZm0GwVI_865850_873670,s0mDZm0GwVI,0,balancing,balancing,balancing,10,10,True,exact,3,"[[9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+sg05Op-PZ9E_1693730_1700350,sg05Op-PZ9E,0,bbq,BBQ,bbq,2,2,True,exact,2,"[[2, 3], [3, 4]]",False,False,True,True,2,4,baby kia
+syT-MFPWjm4_1583830_1591920,syT-MFPWjm4,0,verb,verb,verb,5,5,True,exact,1,"[[5, 6]]",True,False,True,False,,,
+syT-MFPWjm4_1636960_1645190,syT-MFPWjm4,0,parental,parental,parental,12,12,True,exact,3,"[[12, 13], [13, 14], [14, 15]]",False,False,True,False,,,
+tWuwxBzDspY_43510_51910,tWuwxBzDspY,0,organize,organize,organize,7,7,True,exact,2,"[[8, 8], [8, 9]]",False,True,True,False,,,
+tWuwxBzDspY_59090_69260,tWuwxBzDspY,0,started,started,started,2,2,True,exact,3,"[[2, 3], [3, 4], [4, 5]]",False,False,True,False,,,
+tWuwxBzDspY_880690_890480,tWuwxBzDspY,0,pretty,Pretty,pretty,36,36,True,exact,8,"[[35, 36], [36, 37], [37, 38], [38, 39], [39, 40], [40, 41], [41, 42], [42, 43]]",False,False,True,False,,,
+tpu0kRr_U3o_1758050_1765590,tpu0kRr_U3o,0,realistic,realistic,realistic,16,16,True,exact,2,"[[19, 20], [20, 21]]",False,False,True,True,19,21,theo tips
+tpu0kRr_U3o_1965750_1972180,tpu0kRr_U3o,0,goodbye,Goodbye,goodbye,20,20,True,exact,3,"[[19, 19], [19, 20], [20, 20]]",False,True,True,False,,,
+tpu0kRr_U3o_466160_474590,tpu0kRr_U3o,0,interpersonal,interpersonal,interpersonal,16,16,True,exact,2,"[[16, 17], [17, 18]]",False,False,True,True,16,18,inter personal
+tpu0kRr_U3o_765430_775790,tpu0kRr_U3o,0,interpersonal,interpersonal,interpersonal,10,10,True,exact,6,"[[14, 15], [15, 16], [16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+uXfjsmJ4LDs_1851300_1864150,uXfjsmJ4LDs,0,isolated,isolated,isolated,30,30,True,exact,1,"[[30, 31]]",True,False,True,True,30,32,isolated từ
+uXfjsmJ4LDs_1851300_1864150,uXfjsmJ4LDs,1,isolation,isolation,isolation,48,48,True,exact,3,"[[49, 50], [50, 51], [51, 52]]",False,False,True,False,,,
+uXfjsmJ4LDs_2109050_2116710,uXfjsmJ4LDs,0,scanning,scanning,scanning,5,5,True,exact,2,"[[7, 8], [8, 9]]",False,False,True,True,7,9,can nên
+uXfjsmJ4LDs_3138910_3146760,uXfjsmJ4LDs,0,joint,joint,joint,9,9,True,exact,2,"[[10, 11], [11, 12]]",False,False,True,False,,,
+uXfjsmJ4LDs_321190_329270,uXfjsmJ4LDs,0,higher,higher,higher,2,2,True,exact,1,"[[0, 0]]",True,True,False,False,,,
+uXfjsmJ4LDs_939250_948720,uXfjsmJ4LDs,0,selection,selection,selection,5,5,True,exact,4,"[[6, 7], [7, 8], [8, 9], [9, 10]]",False,False,True,False,,,
+ukVRjGeIOyA_370930_378320,ukVRjGeIOyA,0,waterfall,waterfall,waterfall,6,6,True,exact,1,"[[6, 7]]",True,False,True,True,6,7,watford
+ukVRjGeIOyA_604440_614500,ukVRjGeIOyA,0,responsible,responsible,responsible,27,27,True,exact,7,"[[28, 29], [29, 30], [30, 31], [31, 32], [32, 33], [33, 34], [34, 35]]",False,False,True,False,,,
+ukVRjGeIOyA_637910_645420,ukVRjGeIOyA,0,responsible,responsible,responsible,14,14,True,exact,4,"[[16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,True,16,20,rét bon xì bồ
+uvBVQ9dkdqQ_2079310_2087760,uvBVQ9dkdqQ,0,guru,guru,guru,11,11,True,exact,2,"[[10, 11], [11, 12]]",False,False,True,False,,,
+uvBVQ9dkdqQ_550980_561990,uvBVQ9dkdqQ,0,lms,LMS,lms,36,36,True,exact,3,"[[35, 36], [36, 37], [37, 38]]",False,False,True,True,35,38,eo em ét
+uvBVQ9dkdqQ_5972900_5982310,uvBVQ9dkdqQ,0,multitasking,multitasking,multitasking,14,14,True,exact,2,"[[14, 15], [15, 16]]",False,False,True,True,14,16,man utd
+uvBVQ9dkdqQ_6969700_6976590,uvBVQ9dkdqQ,0,creation,creation,creation,12,12,True,exact,3,"[[13, 14], [14, 15], [15, 16]]",False,False,True,True,13,16,cơ ri ân
+uvBVQ9dkdqQ_9570670_9578420,uvBVQ9dkdqQ,0,fighting,fighting,fighting,16,16,True,exact,2,"[[16, 17], [17, 18]]",False,False,True,True,16,18,file tên
+v6iRO5D3loA_1000430_1006810,v6iRO5D3loA,0,idsa,IDSA,idsa,6,6,True,exact,5,"[[7, 8], [8, 9], [9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+v6iRO5D3loA_1045320_1054610,v6iRO5D3loA,0,idsa,IDSA,idsa,33,33,True,exact,1,"[[34, 35]]",True,False,True,False,,,
+v6iRO5D3loA_505880_514770,v6iRO5D3loA,0,idsa,IDSA,idsa,19,19,True,exact,6,"[[19, 20], [20, 21], [21, 22], [22, 23], [23, 24], [24, 25]]",False,False,True,False,,,
+v6iRO5D3loA_534200_543750,v6iRO5D3loA,0,idsa,IDSA,idsa,26,26,True,exact,3,"[[26, 27], [27, 28], [28, 29]]",False,False,True,True,26,29,ai đĩa xây
+v6iRO5D3loA_947940_955950,v6iRO5D3loA,0,idsa,IDSA,idsa,22,22,True,exact,3,"[[22, 23], [23, 24], [24, 25]]",False,False,True,True,22,25,ai đia sây
+vS_NiBZqRzw_388120_396940,vS_NiBZqRzw,0,worker,worker,worker,2,2,True,exact,1,"[[2, 3]]",True,False,True,False,,,
+vS_NiBZqRzw_40460_49870,vS_NiBZqRzw,0,graduate,graduate,graduate,36,36,True,exact,2,"[[34, 35], [35, 36]]",False,False,True,False,,,
+vS_NiBZqRzw_559380_569110,vS_NiBZqRzw,0,qualify,qualify,qualify,21,21,True,exact,3,"[[19, 20], [20, 21], [21, 22]]",False,False,True,True,19,22,qua đi phai
+vS_NiBZqRzw_760380_766820,vS_NiBZqRzw,0,placement,placement,placement,26,26,True,exact,3,"[[28, 29], [29, 30], [30, 31]]",False,False,True,True,28,31,pờ lây sừn
+wPmJsSD9mD4_1016440_1028180,wPmJsSD9mD4,0,add-on,add on,add-on,25,25,False,canonical,2,"[[26, 27], [27, 28]]",False,False,True,True,26,28,ét on
+wPmJsSD9mD4_428430_435540,wPmJsSD9mD4,0,pv,PV,pv,5,5,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+wPmJsSD9mD4_4574380_4580950,wPmJsSD9mD4,0,lock,lock,lock,27,27,True,exact,1,"[[23, 24]]",True,False,True,True,23,24,lóc
+wUc8sPjdGjE_122280_128110,wUc8sPjdGjE,0,esbl,ESBL,esbl,0,0,True,exact,3,"[[0, 1], [1, 2], [2, 3]]",False,False,True,False,,,
+wUc8sPjdGjE_144260_152070,wUc8sPjdGjE,0,esbl,ESBL,esbl,20,20,True,exact,3,"[[23, 24], [24, 25], [25, 26]]",False,False,True,False,,,
+wUc8sPjdGjE_268600_277050,wUc8sPjdGjE,0,esbl,ESBL,esbl,11,11,True,exact,1,"[[10, 11]]",True,False,True,False,,,
+wUc8sPjdGjE_74800_83390,wUc8sPjdGjE,0,esbl,ESBL.,esbl,22,22,True,exact,3,"[[35, 36], [36, 37], [37, 38]]",False,False,True,False,,,
+wUc8sPjdGjE_98030_105760,wUc8sPjdGjE,0,esbl,ESBL,esbl,8,8,True,exact,3,"[[8, 9], [9, 10], [10, 11]]",False,False,True,True,8,11,ét bê lơ
+wiQZovUCUKk_1622410_1633140,wiQZovUCUKk,0,transition,transition,transition,9,9,True,exact,3,"[[9, 10], [10, 11], [11, 12]]",False,False,True,True,9,12,the trazil sần
+wiQZovUCUKk_1769900_1779700,wiQZovUCUKk,0,environment,environment,environment,34,34,True,exact,2,"[[33, 34], [34, 35]]",False,False,True,False,,,
+wiQZovUCUKk_3614220_3626680,wiQZovUCUKk,0,coordinator,coordinator,coordinator,29,29,True,exact,3,"[[28, 29], [29, 30], [30, 31]]",False,False,True,False,,,
+wiQZovUCUKk_3641410_3650310,wiQZovUCUKk,0,responsible,responsible,responsible,33,33,True,exact,4,"[[36, 37], [37, 38], [38, 39], [39, 40]]",False,False,True,True,36,40,rép son sư bồ
+wzEqEZUxmUY_122870_132730,wzEqEZUxmUY,0,agriculture,Agriculture,agriculture,26,26,True,exact,5,"[[26, 27], [27, 28], [28, 29], [29, 30], [30, 31]]",False,False,True,False,,,
+wzEqEZUxmUY_143640_152960,wzEqEZUxmUY,0,agriculture,agriculture,agriculture,28,28,True,exact,4,"[[28, 29], [29, 30], [30, 31], [31, 32]]",False,False,True,False,,,
+wzEqEZUxmUY_1565020_1574050,wzEqEZUxmUY,0,subcontract,Subcontract,subcontract,27,27,True,exact,2,"[[30, 31], [31, 32]]",False,False,True,False,,,
+wzEqEZUxmUY_76980_87790,wzEqEZUxmUY,0,agriculture,Agriculture,agriculture,24,24,True,exact,3,"[[23, 24], [24, 25], [25, 26]]",False,False,True,False,,,
+wzEqEZUxmUY_85100_95500,wzEqEZUxmUY,0,agriculture,Agriculture,agriculture,11,11,True,exact,7,"[[13, 14], [14, 15], [15, 16], [16, 17], [17, 18], [18, 19], [19, 20]]",False,False,True,False,,,
+xSgPxnfxUHk_103840_111390,xSgPxnfxUHk,0,adelaide,Adelaide,adelaide,27,27,True,exact,2,"[[26, 27], [27, 28]]",False,False,True,False,,,
+xSgPxnfxUHk_117350_124460,xSgPxnfxUHk,0,adelaide,Adelaide,adelaide,28,28,True,exact,1,"[[28, 29]]",True,False,True,True,28,29,ashley
+xSgPxnfxUHk_235890_244020,xSgPxnfxUHk,0,adelaide,Adelaide,adelaide,9,9,True,exact,1,"[[8, 9]]",True,False,True,True,8,9,adele
+xSgPxnfxUHk_508480_515120,xSgPxnfxUHk,0,adelaide,Adelaide,adelaide,25,25,True,exact,1,"[[25, 26]]",True,False,True,True,25,26,adele
+xSgPxnfxUHk_63610_70040,xSgPxnfxUHk,0,adelaide,Adelaide,adelaide,5,5,True,exact,1,"[[5, 6]]",True,False,True,True,5,6,adela
+xioxrWXR1Q0_126390_133280,xioxrWXR1Q0,0,span,span,span,5,5,True,exact,1,"[[6, 7]]",True,False,True,False,,,
+xioxrWXR1Q0_348280_358040,xioxrWXR1Q0,0,high-level,high level,high-level,19,19,False,canonical,2,"[[23, 24], [24, 25]]",False,False,True,False,,,
+xioxrWXR1Q0_507510_516480,xioxrWXR1Q0,0,hosting,hosting,hosting,8,8,True,exact,4,"[[8, 9], [9, 10], [10, 11], [11, 12]]",False,False,True,False,,,
+xioxrWXR1Q0_581110_588880,xioxrWXR1Q0,0,balancing,balancing,balancing,11,11,True,exact,1,"[[11, 12]]",True,False,True,False,,,
+ysIRuF7XQbk_574740_584430,ysIRuF7XQbk,0,balancing,balancing,balancing,3,3,True,exact,2,"[[3, 4], [4, 5]]",False,False,True,False,,,
+ysIRuF7XQbk_589750_598220,ysIRuF7XQbk,0,existing,existing,existing,11,11,True,exact,2,"[[11, 12], [12, 13]]",False,False,True,False,,,
+ysIRuF7XQbk_619510_627710,ysIRuF7XQbk,0,balancing,balancing,balancing,2,2,True,exact,4,"[[2, 3], [3, 4], [4, 5], [5, 6]]",False,False,True,False,,,
+ysIRuF7XQbk_730380_739960,ysIRuF7XQbk,0,updating,updating,updating,22,22,True,exact,2,"[[24, 25], [25, 26]]",False,False,True,False,,,
+z2_uDrnfR8g_1016240_1022180,z2_uDrnfR8g,0,coordinate,coordinate,coordinate,22,22,True,exact,3,"[[22, 23], [23, 24], [24, 25]]",False,False,True,True,22,25,cô đi nết
+z2_uDrnfR8g_567710_573560,z2_uDrnfR8g,0,solving,solving,solving,12,12,True,exact,3,"[[11, 12], [12, 13], [13, 14]]",False,False,True,False,,,
+z2_uDrnfR8g_729450_738360,z2_uDrnfR8g,0,sensitive,sensitive,sensitive,14,14,True,exact,2,"[[15, 16], [16, 17]]",False,False,True,True,15,17,sexy thiết
+z2_uDrnfR8g_749640_758950,z2_uDrnfR8g,0,student,students,students,28,28,True,exact,1,"[[30, 31]]",True,False,True,True,30,31,studio
+z2_uDrnfR8g_769010_777160,z2_uDrnfR8g,0,coordinator,coordinator,coordinator,2,2,True,exact,6,"[[0, 0], [0, 1], [1, 1], [1, 2], [2, 2], [2, 3]]",False,True,True,False,,,
+z3ly3CjFpPA_1111810_1118450,z3ly3CjFpPA,0,likely,likely,likely,5,5,True,exact,1,"[[4, 4]]",True,True,False,False,,,
+z3ly3CjFpPA_1404450_1411920,z3ly3CjFpPA,0,instinct,instinct,instinct,11,11,True,exact,1,"[[11, 12]]",True,False,True,False,,,
+z3ly3CjFpPA_2043320_2050530,z3ly3CjFpPA,0,belief,belief,belief,8,8,True,exact,3,"[[2, 2], [2, 3], [3, 3]]",False,True,True,False,,,
+z3ly3CjFpPA_2083880_2089990,z3ly3CjFpPA,0,supported,supported,supported,22,22,True,exact,1,"[[22, 23]]",True,False,True,False,,,
+z3ly3CjFpPA_734530_745960,z3ly3CjFpPA,0,until,until,until,7,7,True,exact,3,"[[0, 0], [0, 1], [1, 1]]",False,True,True,False,,,
+zFbA28xHy2w_14340_22590,zFbA28xHy2w,0,lens,lens,lens,31,31,True,exact,1,"[[29, 30]]",True,False,True,True,29,30,len
+zFbA28xHy2w_330390_339160,zFbA28xHy2w,0,housing,housing,housing,16,16,True,exact,2,"[[14, 15], [15, 16]]",False,False,True,False,,,
+zFbA28xHy2w_431250_439860,zFbA28xHy2w,0,housing,housing,housing,5,5,True,exact,2,"[[5, 6], [6, 7]]",False,False,True,True,5,7,hao dinh
+zFbA28xHy2w_561910_569800,zFbA28xHy2w,0,ultra,Ultra,ultra,3,3,True,exact,1,"[[3, 4]]",True,False,True,False,,,
+zFbA28xHy2w_561910_569800,zFbA28xHy2w,1,atlas,Atlas,atlas,7,7,True,exact,2,"[[7, 7], [7, 8]]",False,True,True,False,,,
+zV8-8Sqha4U_1314490_1324820,zV8-8Sqha4U,0,nutrition,Nutrition,nutrition,15,15,True,exact,4,"[[15, 16], [16, 17], [17, 18], [18, 19]]",False,False,True,False,,,
+zV8-8Sqha4U_1551320_1562470,zV8-8Sqha4U,0,otc,OTC,otc,26,26,True,exact,5,"[[26, 27], [27, 28], [28, 29], [29, 30], [30, 31]]",False,False,True,False,,,
+zV8-8Sqha4U_2228170_2234960,zV8-8Sqha4U,0,elastin,elastin,elastin,13,13,True,exact,5,"[[13, 14], [14, 15], [15, 16], [16, 17], [17, 18]]",False,False,True,False,,,
+zV8-8Sqha4U_886010_891950,zV8-8Sqha4U,0,etc,ETC,etc,6,6,True,exact,2,"[[5, 6], [6, 6]]",False,True,True,False,,,
+z_HzpXSLSTQ_2730570_2741360,z_HzpXSLSTQ,0,opt,OPT,opt,23,23,True,exact,3,"[[22, 23], [23, 24], [24, 25]]",False,False,True,False,,,
+z_HzpXSLSTQ_4177900_4185990,z_HzpXSLSTQ,0,mature,mature,mature,13,13,True,exact,5,"[[14, 15], [15, 16], [16, 17], [17, 18], [18, 19]]",False,False,True,False,,,
+z_HzpXSLSTQ_594670_604540,z_HzpXSLSTQ,0,robotic,robotics,robotics,8,8,True,exact,1,"[[8, 9]]",True,False,True,False,,,
+znpz96VUguk_2020390_2027800,znpz96VUguk,0,url,URL,url,3,3,True,exact,1,"[[2, 3]]",True,False,True,False,,,
+znpz96VUguk_297460_305670,znpz96VUguk,0,address,address,address,22,22,True,exact,2,"[[24, 24], [24, 25]]",False,True,True,False,,,

@@ -1,0 +1,11 @@
+{
+    "annotations": 190,
+    "distinct_clips": 189,
+    "annotators": 1,
+    "manual_annotation_hash": "22a98a0c52ca8598264c6db5e7d799524fc6ecbb8b7006304493f3154ad4d832",
+    "audit_queue_hash": "676e6ceeea158a8ad8df5ed22af80d31dc395b08671212ba0c2f270564a13743",
+    "evaluation_protocol_hash": "5ccc76c4b1fb759d96febe36122f17b0639b9237c833e4004b98691dd19bf387",
+    "automated_outcomes_hidden_in_interface": true,
+    "classifier_predictions_hidden_in_interface": true,
+    "completed_at_utc": "2027-01-01T04:14:05.345037+00:00"
+}
