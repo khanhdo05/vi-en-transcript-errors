@@ -231,6 +231,8 @@ __marimo__/
 # Cached embeddings and engineered feature matrices
 data/processed/code_switch_om_3000/embeddings/
 data/processed/code_switch_om_3000/engineered_features/
+data/processed/english_target_evaluation/annotations/audio/
+data/processed/english_target_evaluation/annotations/manual_annotations.csv
 
 # Trained models and fitted preprocessing objects
 models/robustness/
